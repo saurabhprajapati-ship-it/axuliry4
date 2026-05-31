@@ -1,0 +1,1161 @@
+[
+  {
+    "id": 1,
+    "title": "Chapter Cover - Modal Auxiliary Verbs",
+    "isCover": true,
+    "author": "Oxford Current English Grammar",
+    "authorSubtitle": "BSEB Class 12 English Grammar Practice System",
+    "description": "Welcome to the Premium Interactive Practice Quiz on Auxiliary and Modal Verbs. This chapter is vital for Bihar Board Class 12 English Grammar, containing high-yield Board pattern MCQs and complete Oxford Book Exercises.",
+    "introText": "Master the rules of auxiliary verbs, clear common confusions (Can vs May, Could vs Was Able To), learn exam short-tricks, and practice all exercises from the Oxford Current English Grammar book converted to premium interactive MCQs.",
+    "mcqs": []
+  },
+  {
+    "id": 2,
+    "title": "Round 1: Lexical vs. Auxiliary Verbs (प्रारंभिक अभ्यास)",
+    "summary": "इस round में आप सीखेंगे कि Main Verb (मुख्य क्रिया) और Helping Verb (सहायक क्रिया) में क्या फर्क है।",
+    "mcqs": [
+      {
+        "q": "Identify the function of 'am' in the sentence: 'I am a boy.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Lexical Participle (कृदंत रूप)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** बच्चो, जब किसी sentence (वाक्य) में केवल एक ही verb (क्रिया) हो, तो वही वाक्य की **Main Verb (मुख्य क्रिया)** होती है। वैसे तो am, is, are, was, were को helping verb (सहायक क्रिया) माना जाता है, लेकिन अगर वाक्य में इनके अलावा कोई दूसरा काम करने वाला शब्द (जैसे play, run, study) न हो, तो ये खुद ही Main Verb बन जाते हैं!\n\n**Example:** \nI am a student. (मैं एक छात्र हूँ।)\nShe is happy. (वह खुश है।)\n\n**Identification Trick:** पूरे वाक्य में देखो कि 'am' के बाद कोई और action word (जैसे playing, reading) है या नहीं। अगर 'am' के बाद कोई दूसरा verb नहीं है, तो 'am' ही Main Verb है।\n\n**Caution:** याद रखो, 'am' गिरगिट की तरह है। अगर यह अकेला है, तो Main Verb है। लेकिन अगर इसके साथ कोई और -ing वाली क्रिया (जैसे running) हो, तो यह Helping Verb बन जाता है।"
+      },
+      {
+        "q": "Identify the function of 'am' in the sentence: 'I am going.'",
+        "options": [
+          "Main Verb (मुख्य क्रिया)",
+          "Helping Verb (सहायक क्रिया)",
+          "Transitive Verb (सकर्मक क्रिया)",
+          "Invariable Modal (अपरिवर्तनीय मॉडल)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Helping Verb (सहायक क्रिया)\n\n**Grammar Rule:** जब वाक्य में दो verbs (क्रियाएँ) हों—एक मुख्य काम बताने वाली (Main Verb, जैसे: going, playing) और दूसरी उसकी मदद करने वाली (Helping Verb, जैसे: am, is, are)—तो समय बताने वाली क्रिया को **Helping Verb (सहायक क्रिया)** कहते हैं। यहाँ 'am' यह बताने में मदद कर रहा है कि काम अभी चल रहा है।\n\n**Example:** \nI am playing cricket. (मैं क्रिकेट खेल रहा हूँ।)\nThey are studying. (वे पढ़ रहे हैं।)\n\n**Identification Trick:** वाक्य में देखो कि 'am' के बाद क्या कोई V-ing (जैसे going, eating) आया है? अगर हाँ, तो 'am' Helping Verb होगा और V-ing वाला शब्द Main Verb होगा।\n\n**Caution:** ध्यान रहे, अगर वाक्य में 'am' के बाद कोई action verb न हो (जैसे: I am a doctor), तो 'am' Helping Verb नहीं बल्कि Main Verb बन जाता है।"
+      },
+      {
+        "q": "Identify the function of 'did' in the sentence: 'He did it.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Primary Auxiliary (प्राथमिक सहायक)",
+          "Main Verb (मुख्य क्रिया)",
+          "Marginal Modal (मार्जिनल मॉडल)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** 'did' क्रिया 'do' (करना) का दूसरा रूप (V2) है। जब वाक्य में 'did' अकेला हो और उसके बाद कोई और action verb (जैसे go, eat, play) न हो, तो 'did' ही वाक्य का मुख्य काम यानी **Main Verb** बन जाता है। यहाँ 'did' का अर्थ 'किया' है।\n\n**Example:** \nI did my homework. (मैंने अपना गृहकार्य किया।)\nShe did her best. (उसने अपना सर्वश्रेष्ठ प्रयास किया।)\n\n**Identification Trick:** वाक्य में 'did' के बाद देखो कि क्या कोई दूसरी क्रिया (जैसे go, study) है? अगर 'did' के बाद कोई verb नहीं है (जैसे 'it' या 'homework' जो कि noun/pronoun हैं), तो 'did' ही Main Verb है।\n\n**Caution:** 'did' का प्रयोग Helping Verb की तरह भी होता है जब वाक्य नकारात्मक (negative) या प्रश्नवाचक (interrogative) हो (जैसे: He did not go)।"
+      },
+      {
+        "q": "Identify the function of 'did' in the sentence: 'He did not go.'",
+        "options": [
+          "Main Verb (मुख्य क्रिया)",
+          "Helping Verb (सहायक क्रिया)",
+          "Copula Verb (संयोजक क्रिया)",
+          "Intransitive Verb (अकर्मक क्रिया)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Helping Verb (सहायक क्रिया)\n\n**Grammar Rule:** Simple Past Tense में नकारात्मक (negative) वाक्य बनाते समय हम 'did not + V1 (क्रिया का पहला रूप)' का प्रयोग करते हैं। इस स्थिति में, असली काम बताने वाली क्रिया (जैसे: go) **Main Verb** होती है, और 'did' केवल काल (tense) और नकारात्मकता बताने में मदद करता है। इसलिए 'did' यहाँ **Helping Verb** है।\n\n**Example:** \nShe did not write a letter. (उसने पत्र नहीं लिखा।)\nWe did not play. (हम नहीं खेले।)\n\n**Identification Trick:** वाक्य में 'did' के बाद 'not' और एक action verb (जैसे go, write, play) को ढूँढो। अगर 'did' के बाद कोई क्रिया आ रही है, तो 'did' हमेशा Helping Verb होगा।"
+      },
+      {
+        "q": "Identify the function of 'have' in the sentence: 'I have no money.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Perfect Aspect Helper (पूर्ण सहायक)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** जब 'have' का उपयोग मालिकाना हक या संबंध (possession यानी पास होना या रखना) दिखाने के लिए किया जाए और वाक्य में कोई दूसरी क्रिया न हो, तो 'have' वाक्य का **Main Verb** (मुख्य क्रिया) बन जाता है।\n\n**Example:** \nI have a pen. (मेरे पास एक पेन है।)\nThey have a big house. (उनके पास एक बड़ा घर है।)\n\n**Identification Trick:** वाक्य में 'have' के बाद देखो—क्या कोई क्रिया (verb) है या कोई संज्ञा (noun जैसे money, pen, dog)? अगर 'have' के बाद कोई action verb नहीं है, तो 'have' ही Main Verb है।\n\n**Caution:** याद रखें, अगर 'have' के बाद क्रिया का तीसरा रूप (V3, जैसे eaten, gone) आ जाए, तो 'have' Helping Verb बन जाता है।"
+      },
+      {
+        "q": "Identify the function of 'have' in the sentence: 'I have eaten.'",
+        "options": [
+          "Main Verb (मुख्य क्रिया)",
+          "Helping Verb (सहायक क्रिया)",
+          "Transitive Ordinary Verb (सकर्मक साधारण क्रिया)",
+          "State Verb (अवस्था क्रिया)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Helping Verb (सहायक क्रिया)\n\n**Grammar Rule:** Present Perfect Tense में 'has/have' के साथ हमेशा क्रिया का तीसरा रूप (V3 - Past Participle) जैसे eaten, gone, done आदि आता है। इस स्थिति में, 'has/have' वाक्य में **Helping Verb** (सहायक क्रिया) का काम करती है क्योंकि यह काम के पूरे होने का समय बताने में मदद कर रही है।\n\n**Example:** \nI have done my work. (मैंने अपना काम कर लिया है।)\nShe has written a story. (उसने एक कहानी लिखी है।)\n\n**Identification Trick:** वाक्य में 'have' के बाद क्रिया का तीसरा रूप (V3 जैसे eaten, finished, gone) देखो। अगर V3 है, तो 'have' निश्चित रूप से Helping Verb है।"
+      },
+      {
+        "q": "Identify the functions of 'do' and 'have' in the sentence: 'What do you have?'",
+        "options": [
+          "'do' is Helping Verb, 'have' is Main Verb",
+          "'do' is Main Verb, 'have' is Helping Verb",
+          "Both are Helping Verbs",
+          "Both are Main Verbs"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** 'do' is Helping Verb, 'have' is Main Verb\n\n**Grammar Rule:** Present Simple Tense में प्रश्न (question) पूछने के लिए हम 'do/does' का प्रयोग subject (you) से पहले Helping Verb के रूप में करते हैं। वहीं, 'have' यहाँ 'पास होना' (possession) बताने के लिए आया है, इसलिए 'have' वाक्य की मुख्य क्रिया यानी **Main Verb** है।\n\n**Example:** \nDo you have a pencil? (क्या तुम्हारे पास पेंसिल है?)\nWhat does he have? (उसके पास क्या है?)\n\n**Identification Trick:** प्रश्नवाचक वाक्यों (questions) में वाक्य की शुरुआत या subject से पहले आने वाला 'do' हमेशा Helping Verb होता है, और अंत में मालिकाना हक दर्शाने वाला 'have' Main Verb होता है।"
+      },
+      {
+        "q": "Identify the function of 'been' in the sentence: 'I have been absent.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Main Verb (मुख्य क्रिया)",
+          "Participle Adjective (कृदंत विशेषण)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** 'Been' असल में 'be' (होना/रहना) क्रिया का तीसरा रूप (V3) है। जब वाक्य में 'been' के बाद कोई दूसरी मुख्य क्रिया (जैसे studying, playing) न हो, बल्कि कोई विशेषण (adjective) या संज्ञा (noun) हो, तो 'been' खुद ही वाक्य का **Main Verb** (मुख्य क्रिया) बन जाता है।\n\n**Example:** \nShe has been sick. (वह बीमार रही है।)\nWe have been friends for years. (हम सालों से दोस्त रहे हैं।)\n\n**Identification Trick:** वाक्य में 'been' के बाद वाले शब्द को देखें। 'absent' (अनुपस्थित) एक adjective है, कोई verb नहीं। चूँकि 'been' के बाद कोई action verb नहीं है, इसलिए 'been' यहाँ Main Verb है।\n\n**Caution:** ध्यान रखें, अगर वाक्य में 'been' के बाद कोई -ing वाली क्रिया हो (जैसे 'been reading'), तो 'been' Helping Verb कहलाएगा।"
+      },
+      {
+        "q": "Identify the roles of the verbs in the sentence: 'I have been eating.'",
+        "options": [
+          "'have' is Helping Verb, 'been' and 'eating' are Main Verbs",
+          "'have' and 'been' are Helping Verbs, 'eating' is Main Verb",
+          "'have' is Main Verb, 'been' and 'eating' are Helping Verbs",
+          "All three are Helping Verbs"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** 'have' and 'been' are Helping Verbs, 'eating' is Main Verb\n\n**Grammar Rule:** यह वाक्य Present Perfect Continuous Tense का है। इस tense में जो क्रिया मुख्य काम (action) दर्शाती है (जैसे: eating - खाना), वह **Main Verb** होती है। और इस टेंस को बनाने में मदद करने वाली दोनों क्रियाएँ (have और been) **Helping Verbs** (सहायक क्रियाएँ) कहलाती हैं।\n\n**Example:** \nThey have been playing since morning. (वे सुबह से खेल रहे हैं।)\nShe has been sleeping. (वह सो रही है।)\n\n**Identification Trick:** वाक्य के अंत में आने वाली action verb (जैसे eating, running, watching) ही हमेशा Main Verb होती है। उसके पहले आने वाले 'have been' या 'has been' Helping Verbs होते हैं।\n\n**Caution:** पिछले प्रश्न में 'I have been absent' में 'been' Main Verb था क्योंकि आगे कोई और verb नहीं थी। यहाँ आगे 'eating' (verb) है, इसलिए यहाँ 'been' Helping Verb बन गया है।"
+      },
+      {
+        "q": "Identify the function of 'need' in the sentence: 'You need not go.'",
+        "options": [
+          "Main Verb (मुख्य क्रिया)",
+          "Helping Verb (सहायक क्रिया)",
+          "Transitive Verb (सकर्मक क्रिया)",
+          "Noun (संज्ञा)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Helping Verb (सहायक क्रिया)\n\n**Grammar Rule:** 'Need' एक semi-modal या marginal verb है, जिसका उपयोग Helping Verb और Main Verb दोनों रूपों में होता है। जब 'need' के ठीक बाद 'not' और फिर क्रिया का पहला रूप (V1) बिना 'to' के आए (जैसे: need not go), तो 'need' वहाँ **Helping Verb (Modal)** का काम करती है।\n\n**Example:** \nYou need not worry. (तुम्हें चिंता करने की आवश्यकता नहीं है।)\nHe need not come. (उसे आने की जरूरत नहीं है।)\n\n**Identification Trick:** अगर वाक्य में 'need not + V1' (बिना 'to' के) लिखा हो, तो 'need' हमेशा Helping Verb होगा।\n\n**Caution:** साधारण वाक्यों में 'need' के बाद 'to' का प्रयोग होता है (जैसे: I need to go), लेकिन Helping Verb के रूप में 'need not' के बाद 'to' नहीं लगाया जाता।"
+      },
+      {
+        "q": "Identify the function of 'need' in the sentence: 'You need my help.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Main Verb (मुख्य क्रिया)",
+          "Conjunction (संयोजक)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** जब 'need' का उपयोग 'जरूरत होना या आवश्यकता होना' के अर्थ में किया जाता है और उसके बाद कोई संज्ञा (noun) या सर्वनाम (pronoun) आए, तो 'need' वाक्य का **Main Verb** (मुख्य क्रिया) होता है।\n\n**Example:** \nI need a new book. (मुझे एक नई किताब की जरूरत है।)\nHe needs water. (उसे पानी की आवश्यकता है।)\n\n**Identification Trick:** वाक्य में 'need' के बाद देखो—क्या 'my help' (संज्ञा) या कोई अन्य वस्तु लिखी है? अगर 'need' के बाद कोई दूसरी क्रिया (verb) नहीं है, तो 'need' ही Main Verb है।"
+      },
+      {
+        "q": "Identify the function of 'used' in the sentence: 'He used it carefully.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Adjective (विशेषण)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** 'Use' (उपयोग करना) एक साधारण क्रिया है, जिसका past tense रूप 'used' (उपयोग किया) होता है। जब वाक्य में 'used' का अर्थ 'इस्तेमाल किया' हो और इसके साथ 'to' न लगा हो, तो यह वाक्य का **Main Verb** (क्रिया का दूसरा रूप - V2) होता है।\n\n**Example:** \nShe used a pen to write. (उसने लिखने के लिए पेन का उपयोग किया।)\nI used your laptop. (मैंने तुम्हारा लैपटॉप इस्तेमाल किया।)\n\n**Identification Trick:** वाक्य में केवल 'used' लिखा हो और उसके तुरंत बाद कोई object (जैसे it, a pen, my phone) हो, तो वह Main Verb है।\n\n**Caution:** ध्यान रखें कि 'used to' (जिसमें 'to' साथ होता है) भूतकाल की किसी पुरानी आदत को बताने के लिए Helping Verb (Modal) का काम करता है (जैसे: He used to play cricket)।"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Round 2: Can & Could — Ability और Polite Request",
+    "summary": "इस round में 'Can' (ability, theoretical possibility, nature/habit) और 'Could' (past ability, polite request, hypothetical condition) सीखेंगे।",
+    "mcqs": [
+      {
+        "q": "The blind _______ not see.",
+        "options": [
+          "may (शायद)",
+          "should (चाहिए)",
+          "can (सकते हैं)",
+          "need (जरूरत)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** can (सकते हैं)\n\n**Grammar Rule:** जब हमें किसी व्यक्ति या जीव की **योग्यता (ability)** या **शारीरिक/मानसिक क्षमता (capacity)** की बात करनी हो, तो हम **'can'** का प्रयोग करते हैं। देखना (see) एक शारीरिक क्षमता है, और अंधा व्यक्ति देख नहीं सकता, इसलिए क्षमता की कमी बताने के लिए 'can not' का प्रयोग होता है।\n\n**Example:** \nA normal person can see. (एक सामान्य व्यक्ति देख सकता है।)\nFish can swim. (मछली तैर सकती है।)\n\n**Identification Trick:** वाक्य में 'blind' (अंधे) और 'see' (देखना) शब्दों को देखें। यह शारीरिक क्षमता (physical capacity) से जुड़ा हुआ है। क्षमता की बात हो, तो हमेशा **'can'** का उपयोग करें।\n\n**Caution:** 'May' का प्रयोग संभावना के लिए होता है, लेकिन यहाँ यह एक निश्चित शारीरिक सत्य है, इसलिए 'may' का प्रयोग नहीं होगा।"
+      },
+      {
+        "q": "_______ you help me, please?",
+        "options": [
+          "Should (चाहिए)",
+          "Must (जरूर)",
+          "Could (कृपया)",
+          "Might (शायद)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Could (कृपया)\n\n**Grammar Rule:** जब हम किसी से बहुत ही आदर और विनम्रता के साथ कोई **विनम्र अनुरोध (polite request)** करते हैं, तो वाक्य की शुरुआत में **'Could'** का प्रयोग किया जाता है। 'Could' वाक्य को बहुत ही मीठा और शिष्ट बना देता है।\n\n**Example:** \nCould you pass the salt, please? (क्या आप कृपया नमक बढ़ा देंगे?)\nCould you open the door? (क्या आप दरवाजा खोल सकते हैं?)\n\n**Identification Trick:** वाक्य के अंत में 'please' (कृपया) शब्द लगा हो और प्रश्न पूछा जा रहा हो, तो विनम्रता दर्शाने के लिए आँख बंद करके **'Could'** का चुनाव करें।\n\n**Caution:** हालांकि दोस्तों के साथ 'Can' का प्रयोग भी हो सकता है, लेकिन 'please' लगे हुए वाक्यों में 'Could' को सबसे उत्तम और सभ्य माना जाता है।"
+      },
+      {
+        "q": "I _______ speak English fluently.",
+        "options": [
+          "can (सकता हूँ)",
+          "may (शायद)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** can (सकता हूँ)\n\n**Grammar Rule:** जब भी हम अपनी किसी **योग्यता (ability)** या **सीखे हुए कौशल (skill)** की बात करते हैं—जैसे तैरना, बोलना, या कार चलाना—तो उसे दर्शाने के लिए हमेशा **'can'** का प्रयोग करते हैं। 'Can' का अर्थ होता है किसी काम को करने की क्षमता होना।\n\n**Example:** \nI can speak Hindi. (मैं हिंदी बोल सकता हूँ।)\nHe can play the guitar. (वह गिटार बजा सकता है।)\n\n**Identification Trick:** वाक्य में 'speak English fluently' (धाराप्रवाह अंग्रेजी बोलना) लिखा है, जो एक सीखी हुई योग्यता (skill) है। योग्यता बताने के लिए हमेशा **'can'** का प्रयोग करें।"
+      },
+      {
+        "q": "She _______ drive a car at the age of six.",
+        "options": [
+          "can (सकती है)",
+          "could (सकती थी)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकती थी)\n\n**Grammar Rule:** 'Could' असल में 'can' का भूतकाल (past tense) रूप है। जब हम **भूतकाल की किसी योग्यता या क्षमता (past ability/capacity)** की बात करते हैं (कि कोई पहले कुछ कर सकता था), तो हम 'can' की जगह **'could'** का प्रयोग करते हैं।\n\n**Example:** \nWhen he was young, he could run fast. (जब वह जवान था, वह तेज़ दौड़ सकता था।)\nI could speak English when I was ten. (जब मैं दस साल का था, मैं अंग्रेजी बोल सकता था।)\n\n**Identification Trick:** वाक्य के अंत में 'at the age of six' (छह साल की उम्र में) लिखा है, जो भूतकाल (past time) का संकेत है। जब वाक्य में अतीत का समय दिया हो और योग्यता की बात हो, तो 'can' का past form यानी **'could'** चुनें।\n\n**Caution:** ध्यान रखें कि वर्तमान की क्षमता के लिए 'can' आता है, लेकिन बीते हुए समय की क्षमता के लिए हमेशा 'could' ही आता है।"
+      },
+      {
+        "q": "Anybody _______ make mistakes.",
+        "options": [
+          "may (शायद)",
+          "can (सकता है)",
+          "must (जरूर)",
+          "should (चाहिए)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** can (सकता है)\n\n**Grammar Rule:** जब हम किसी ऐसी बात या घटना की बात करते हैं जो किसी के साथ भी हो सकती है, जिसे **सैद्धांतिक संभावना (theoretical possibility)** या **सामान्य सत्य (general truth)** कहा जाता है, तो वहाँ **'can'** का प्रयोग किया जाता है।\n\n**Example:** \nAnyone can learn English. (कोई भी अंग्रेजी सीख सकता है।)\nAccidents can happen anywhere. (दुर्घटनाएँ कहीं भी हो सकती हैं।)\n\n**Identification Trick:** वाक्य में 'Anybody' (कोई भी) शब्द आया है। जब भी कोई नियम या बात सबके लिए सामान्य रूप से सच हो, तो वहाँ हमेशा **'can'** का प्रयोग होता।\n\n**Caution:** 'Can' का प्रयोग सामान्य सत्य (general truth) के लिए होता है, जबकि 'May' का प्रयोग किसी खास परिस्थिति में 'शायद' (factual possibility) बताने के लिए होता है।"
+      },
+      {
+        "q": "When I was young, I _______ swim for hours.",
+        "options": [
+          "can (सकता हूँ)",
+          "could (सकता था)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकता था)\n\n**Grammar Rule:** जब हम अपने बीते हुए समय (भूतकाल) की किसी ताकत, क्षमता या आदत (past ability/capacity) को बताते हैं, तो हम **'could'** का प्रयोग करते हैं। यह 'can' का भूतकाल रूप है।\n\n**Example:** \nWhen I was a child, I could climb trees. (जब मैं बच्चा था, मैं पेड़ों पर चढ़ सकता था।)\nHe could swim well in his youth. (वह अपनी जवानी में अच्छा तैर सकता था।)\n\n**Identification Trick:** वाक्य के शुरू में \"When I was young\" (जब मैं जवान था) लिखा है। 'Was' भूतकाल का सूचक है, इसलिए भूतकाल की क्षमता के लिए हम **'could'** का प्रयोग करेंगे।"
+      },
+      {
+        "q": "A liar _______ deceive anyone.",
+        "options": [
+          "may (शायद)",
+          "should (चाहिए)",
+          "can (सकता है)",
+          "ought to (चाहिए)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** can (सकता है)\n\n**Grammar Rule:** जब हम किसी व्यक्ति या जीव के **प्राकृतिक स्वभाव (nature)** या **आदत (habit)** की बात करते हैं कि वह ऐसा कर सकता है, तो हम **'can'** का प्रयोग करते हैं। एक झूठे व्यक्ति का स्वभाव ही धोखा देना होता है, इसलिए यहाँ 'can' का प्रयोग सही है।\n\n**Example:** \nAn honest man can not tell a lie. (एक ईमानदार व्यक्ति झूठ नहीं बोल सकता।)\nA dog can bark at strangers. (एक कुत्ता अजनबियों पर भौंक सकता है।)\n\n**Identification Trick:** वाक्य में 'A liar' (एक झूठा) और 'deceive' (धोखा देना) लिखा है, जो कि स्वभाव (nature) को दिखाता है। स्वभाव या आदत को व्यक्त करने के लिए **'can'** का उपयोग करें।"
+      },
+      {
+        "q": "_______ I borrow your book for a day?",
+        "options": [
+          "Can (क्या मैं)",
+          "Could (क्या मैं — विनम्रता से)",
+          "Must (जरूर)",
+          "Should (चाहिए)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Could (क्या मैं — विनम्रता से)\n\n**Grammar Rule:** जब हम किसी से बहुत ही शिष्टता, आदर और विनम्रता के साथ कोई चीज़ माँगने या **विनम्र अनुमति (polite permission)** लेने की बात करते हैं, तो **'Could'** का प्रयोग किया जाता है। यह अनुमति माँगने का सबसे आदरणीय तरीका है।\n\n**Example:** \nCould I use your phone for a minute? (क्या मैं एक मिनट के लिए आपका फोन इस्तेमाल कर सकता हूँ?)\nCould I speak to the manager? (क्या मैं मैनेजर साहब से बात कर सकता हूँ?)\n\n**Identification Trick:** वाक्य में किसी से कुछ माँगने (borrow - उधार लेने) की बात हो रही है। जब भी बहुत आदर से अनुमति लेनी हो, तो वाक्य की शुरुआत में **'Could I...?'** का प्रयोग करें।\n\n**Caution:** ध्यान रखें कि 'Can I...?' का प्रयोग दोस्तों के साथ किया जाता है, जबकि बड़ों या अनजान लोगों के साथ विनम्रता के लिए 'Could I...?' या 'May I...?' का प्रयोग होता है।"
+      },
+      {
+        "q": "If we had more money, we _______ buy a car.",
+        "options": [
+          "can (सकते हैं)",
+          "could (सकते थे)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकते थे)\n\n**Grammar Rule:** जब हम किसी **काल्पनिक परिस्थिति (hypothetical/imaginary situation)** की बात करते हैं कि \"अगर हमारे पास ऐसा होता, तो हम ऐसा कर पाते,\" तो क्षमता दर्शाने के लिए हम **'could'** का प्रयोग करते हैं। यह Conditional Sentence (Type 2) का नियम है: 'If + Past Tense (had), Subject + could + V1'।\n\n**Example:** \nIf I had wings, I could fly. (अगर मेरे पास पंख होते, तो मैं उड़ सकता था।)\nIf she studied hard, she could pass. (अगर वह कड़ी मेहनत करती, तो वह पास हो सकती थी।)\n\n**Identification Trick:** वाक्य की शुरुआत 'If' से हो रही है और उसके साथ 'had' (Simple Past) लगा है। जब भी 'If + Past Tense' का जोड़ा हो, तो दूसरे भाग में हमेशा **'could'** (या would) आता है।"
+      },
+      {
+        "q": "Ram told me that he _______ help me.",
+        "options": [
+          "can (सकता है)",
+          "could (सकता था)",
+          "may (शायद)",
+          "should (चाहिए)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकता था)\n\n**Grammar Rule:** नरेशन (Narration / Indirect Speech) के नियमानुसार, जब मुख्य वाक्य (Reporting Verb) भूतकाल में हो (जैसे: told, said), तो आगे के वाक्य (Reported Speech) में आने वाला 'can' बदलकर **'could'** हो जाता है। इसे काल का संतुलन (Tense Harmony) कहते हैं।\n\n**Example:** \nHe said that he could run fast. (उसने कहा कि वह तेज़ दौड़ सकता था।)\nShe told me that she could cook. (उसने मुझसे कहा कि वह खाना बना सकती थी।)\n\n**Identification Trick:** वाक्य में 'told' (कहना का V2 रूप) लगा है, जो भूतकाल का संकेत है। जब शुरू का हिस्सा Past में हो, तो आगे भी 'can' नहीं बल्कि उसका past form **'could'** ही आएगा।"
+      },
+      {
+        "q": "A saint _______ harm no one.",
+        "options": [
+          "can (सकता है)",
+          "may (शायद)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** can (सकता है)\n\n**Grammar Rule:** किसी व्यक्ति के **प्राकृतिक स्वभाव (nature)** या चरित्र को दर्शाने के लिए हम **'can'** का प्रयोग करते हैं। एक संत का स्वभाव ही दयालुता का होता है, इसलिए वे किसी का बुरा या नुकसान नहीं कर सकते।\n\n**Example:** \nA mother can never hate her child. (एक माँ अपने बच्चे से कभी नफरत नहीं कर सकती।)\nA true friend can never betray you. (एक सच्चा दोस्त तुम्हें कभी धोखा नहीं दे सकता।)\n\n**Identification Trick:** वाक्य में 'A saint' (एक संत) और 'harm no one' (किसी को नुकसान न पहुँचाना) लिखा है, जो उनके स्वाभाविक चरित्र को दिखाता है। स्वभाव बताने के लिए **'can'** का प्रयोग करें।"
+      },
+      {
+        "q": "Electricity _______ be dangerous.",
+        "options": [
+          "may (शायद)",
+          "can (हो सकती है)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** can (हो सकती है)\n\n**Grammar Rule:** जब हम किसी सामान्य वैज्ञानिक तथ्य या **सैद्धांतिक संभावना (theoretical possibility)** की बात करते हैं (जो हर परिस्थिति में सच हो सकती है), तो हम **'can'** का प्रयोग करते हैं। बिजली का खतरनाक होना एक सार्वभौमिक सच है।\n\n**Example:** \nFire can burn your skin. (आग तुम्हारी त्वचा जला सकती है।)\nWater can dissolve sugar. (पानी चीनी को घोल सकता है।)\n\n**Identification Trick:** बिजली (Electricity) का खतरनाक होना कोई 'शायद' वाली बात नहीं है, यह एक पक्का वैज्ञानिक सच (general fact) है। ऐसे तथ्यों के लिए हमेशा **'can'** का प्रयोग करें।\n\n**Caution:** ध्यान रखें, 'may' का प्रयोग केवल किसी खास स्थिति की संभावना के लिए होता है (जैसे: It may rain today), लेकिन सार्वभौमिक सत्य के लिए 'can' ही सही है।"
+      },
+      {
+        "q": "He _______ swim across the river.",
+        "options": [
+          "can (सकता है)",
+          "may (शायद)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** can (सकता है)\n\n**Grammar Rule:** किसी व्यक्ति की **शारीरिक क्षमता (physical ability)** या ताकत को दर्शाने के लिए हम **'can'** का प्रयोग करते हैं। तैरकर नदी पार करना शारीरिक शक्ति का काम है।\n\n**Example:** \nHe can lift 50 kg weight. (वह 50 किलो वजन उठा सकता है।)\nI can run five miles. (मैं पांच मील दौड़ सकता हूँ।)\n\n**Identification Trick:** वाक्य में 'swim across the river' (नदी तैरकर पार करना) जैसी शारीरिक योग्यता (ability) की बात की जा रही है। शारीरिक योग्यता बताने के लिए हमेशा **'can'** का प्रयोग करें।"
+      },
+      {
+        "q": "We did all that we _______.",
+        "options": [
+          "can (सकते हैं)",
+          "could (सकते थे)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकते थे)\n\n**Grammar Rule:** जब कोई वाक्य **भूतकाल (past tense)** में शुरू होता है, तो काल के संतुलन (Tense Harmony) को बनाए रखने के लिए हम आगे भी भूतकाल की ही क्रिया का प्रयोग करते हैं। 'Can' का past tense रूप **'could'** होता है।\n\n**Example:** \nHe ran as fast as he could. (वह जितना तेज़ दौड़ सकता था, दौड़ा।)\nShe saved whatever money she could. (उसने जितने पैसे वह बचा सकती थी, बचाए।)\n\n**Identification Trick:** वाक्य के पहले हिस्से में 'did' (do का V2 रूप, यानी Past Tense) का प्रयोग किया गया है। चूँकि शुरुआत Past में हुई है, इसलिए रिक्त स्थान में 'can' नहीं, बल्कि उसका past form **'could'** आएगा।"
+      },
+      {
+        "q": "_______ you, please, post this letter?",
+        "options": [
+          "Should (चाहिए)",
+          "Must (जरूर)",
+          "Could (कृपया)",
+          "Might (शायद)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Could (कृपया)\n\n**Grammar Rule:** जब हम किसी से बहुत ही शिष्टतापूर्वक कोई काम करने का **विनम्र अनुरोध (polite request)** करते हैं, तो वाक्य की शुरुआत **'Could'** से की जाती है। 'Could' के साथ 'please' का प्रयोग वाक्य को बहुत आदरपूर्ण बना देता है।\n\n**Example:** \nCould you please close the window? (क्या आप कृपया खिड़की बंद कर सकते हैं?)\nCould you open the box for me? (क्या आप मेरे लिए यह डिब्बा खोल सकते हैं?)\n\n**Identification Trick:** वाक्य में 'please' (कृपया) शब्द लगा है और अंत में प्रश्नवाचक चिह्न (?) है, जिससे अनुरोध का पता चलता है। विनम्रता से अनुरोध करने के लिए हमेशा **'Could'** का उपयोग करें।\n\n**Caution:** ध्यान रखें कि 'Could' का प्रयोग यहाँ भूतकाल के लिए नहीं, बल्कि वर्तमान में आदर से अनुरोध करने के लिए किया गया है।"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Round 3: May & Might — Permission, Possibility और Purpose",
+    "summary": "इस round में 'May' (formal permission, possibility, purpose, blessing) और 'Might' (past of may, weak possibility, hesitant permission) सीखेंगे।",
+    "mcqs": [
+      {
+        "q": "_______ I come in, sir?",
+        "options": [
+          "Can (क्या मैं)",
+          "May (अनुमति)",
+          "Could (कृपया)",
+          "Might (शायद)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** May (अनुमति)\n\n**Grammar Rule:** जब हमें अपने से बड़े लोगों, जैसे कि शिक्षक (teacher), माता-पिता (parents), या किसी सीनियर से आदर और सम्मान के साथ कोई अनुमति (permission) लेनी हो, तो हम **May** का प्रयोग करते हैं। यह एक औपचारिक (formal) तरीका है।\n\n**Example:**\nMay I come in, sir? (क्या मैं अंदर आ सकता हूँ, सर?)\nMay I drink water, teacher? (क्या मैं पानी पी सकता हूँ, शिक्षक?)\n\n**Identification Trick:**\nअगर वाक्य के अंत में प्रश्नचिह्न (?) हो और वाक्य में 'sir', 'madam', 'teacher' या 'principal' जैसे सम्मानजनक शब्द दिखें, तो खाली स्थान में आँख बंद करके **May** भरें।\n\n**Caution:**\nअपने दोस्तों या बराबर वालों से अनुमति माँगने के लिए 'Can' का प्रयोग करते हैं, लेकिन बड़ों या शिक्षकों के साथ हमेशा **May** का प्रयोग करें क्योंकि बड़ों के सामने 'Can' बोलना असभ्य (rude) माना जाता है।"
+      },
+      {
+        "q": "It _______ rain today.",
+        "options": [
+          "can (सकती है)",
+          "may (शायद / हो सकता है)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** may (शायद / हो सकता है)\n\n**Hint:** आसमान में काले बादल छाए हुए हैं, जिससे बारिश होने की पूरी संभावना है।\n\n**Grammar Rule:** जब किसी काम के होने की अच्छी-खासी संभावना (good possibility) होती है, जिसके पीछे कोई साफ कारण या वजह हो, तो वहाँ हम **may** का प्रयोग करते हैं। इसका मतलब होता है कि 'शायद ऐसा काम हो सकता है'।\n\n**Example:**\nIt may rain today. (आज बारिश हो सकती है।)\nShe may come late. (वह शायद देर से आ सकती है।)\n\n**Identification Trick:**\nजब भी मौसम (जैसे rain, storm) की बात हो या किसी प्राकृतिक घटना की अच्छी संभावना दिखाई दे, तो आम तौर पर **may** का प्रयोग किया जाता है।"
+      },
+      {
+        "q": "May you _______ long!",
+        "options": [
+          "live (जीना)",
+          "lives (जीता है)",
+          "lived (जिया)",
+          "living (जी रहा है)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** live (जीना)\n\n**Hint:** दिल से किसी को लंबी उम्र का आशीर्वाद या शुभकामना दी जा रही है।\n\n**Grammar Rule:** जब हम किसी के लिए दिल से प्रार्थना, शुभकामना, या आशीर्वाद (blessing) देते हैं, तो वाक्य 'May' से शुरू होता है। ऐसे वाक्यों का नियम बहुत सरल है: **May + Subject + Verb का पहला रूप (V1)**। 'May' के बाद हमेशा बिना किसी बदलाव के क्रिया का सबसे सरल रूप (V1) ही आता है।\n\n**Example:**\nMay you live long! (भगवान करे आप लंबी उम्र जिएं!)\nMay God bless you! (भगवान आपका भला करे!)\n\n**Identification Trick:**\nअगर कोई वाक्य **May** से शुरू हो रहा हो और उसके अंत में विस्मयादिबोधक चिह्न (**!**) लगा हो, तो समझ जाएँ कि वहाँ हमेशा Verb की 1st form (जैसे live, go, get) ही आएगी। क्रिया में s, es, ed या ing बिल्कुल न लगाएँ।"
+      },
+      {
+        "q": "We eat so that we _______ live.",
+        "options": [
+          "can (सकते हैं)",
+          "should (चाहिए)",
+          "may (सकें)",
+          "must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** may (सकें)\n\n**Grammar Rule:** जब हम कोई काम किसी खास **उद्देश्य (purpose)** से करते हैं, तो उसे बताने के लिए **may** का प्रयोग किया जाता है। यदि वाक्य के बीच में **'so that'** (ताकि) का प्रयोग किया गया हो, तो उसके बाद हमेशा **may** का ही प्रयोग किया जाता है।\n\n**Example:**\nWe eat so that we may live. (हम खाते हैं ताकि हम जीवित रह सकें।)\nWe study so that we may pass. (हम पढ़ाई करते हैं ताकि हम पास हो सकें।)\n\n**Identification Trick:**\nवाक्य के बीच में **'so that'** शब्द को ढूँढें। अगर 'so that' के पहले Present Tense (जैसे eat, study, work) लगा है, तो उसके बाद खाली स्थान में हमेशा **may** आएगा।"
+      },
+      {
+        "q": "Mohan said that he _______ buy a car.",
+        "options": [
+          "may (शायद)",
+          "might (शायद — past)",
+          "can (सकता है)",
+          "will (गा)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** might (शायद — past)\n\n**Grammar Rule:** जब कोई वाक्य Indirect Speech में होता है और उसका पहला हिस्सा Past Tense (भूतकाल) में हो (जैसे 'Mohan said'), तो आगे के हिस्से में 'may' का प्रयोग नहीं किया जा सकता। 'may' का भूतकाल रूप **might** होता है, इसलिए वहाँ **might** का प्रयोग किया जाता है।\n\n**Example:**\nMohan said that he might buy a car. (मोहन ने कहा कि वह शायद एक कार खरीदे।)\nShe said that she might come tomorrow. (उसने कहा कि वह शायद कल आएगी।)\n\n**Identification Trick:**\nवाक्य में **'said that'** या **'told that'** को ध्यान से देखें। चूँकि 'said' पास्ट टेंस (V2) है, इसलिए इसके साथ हमेशा 'may' का पास्ट रूप यानी **might** ही आएगा।"
+      },
+      {
+        "q": "She _______ come today, but I doubt it.",
+        "options": [
+          "may (शायद)",
+          "might (शायद ही / कम संभावना)",
+          "must (जरूर)",
+          "can (सकती है)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** might (शायद ही / कम संभावना)\n\n**Hint:** उसके आने की उम्मीद बहुत ही कम या न के बराबर है।\n\n**Grammar Rule:** जब किसी काम के होने की संभावना बहुत ही कम (weak or remote possibility) होती है, तो हम **might** का प्रयोग करते हैं। अगर संभावना अच्छी हो तो 'may' का प्रयोग होता है, लेकिन जब उम्मीद बहुत कम हो तो **might** लगाया जाता है।\n\n**Example:**\nShe might come today, but I doubt it. (वह शायद ही आज आए, लेकिन मुझे शक है।)\nHe might pass the exam, but he hasn't studied. (वह शायद ही परीक्षा पास करे, क्योंकि उसने पढ़ाई नहीं की है।)\n\n**Identification Trick:**\nवाक्य में **'but I doubt it'** (लेकिन मुझे शक है), 'not sure', या 'unlikely' जैसे संदेह व्यक्त करने वाले शब्द दिखें, तो आँख बंद करके **might** का चुनाव करें क्योंकि ये कम संभावना को दर्शाते हैं।\n\n**Caution:**\nयाद रखें: **may** का प्रयोग 50% संभावना (शायद) के लिए होता है और **might** का प्रयोग 10-20% संभावना (शायद ही) के लिए होता है।"
+      },
+      {
+        "q": "_______ I smoke in here?",
+        "options": [
+          "Can (क्या मैं)",
+          "May (अनुमति)",
+          "Should (चाहिए)",
+          "Might (संकोचपूर्वक — क्या मैं)"
+        ],
+        "ans": 3,
+        "explanation": "**Answer:** Might (संकोचपूर्वक — क्या मैं)\n\n**Hint:** बहुत हिचकिचाते या झिझकते हुए किसी संवेदनशील काम की अनुमति माँगी जा रही है।\n\n**Grammar Rule:** जब हम बहुत ज़्यादा संकोच, डर या हिचकिचाहट के साथ किसी से कोई अनुमति (hesitant permission) माँगते हैं, तो वहाँ हम वाक्य की शुरुआत **Might** से करते हैं। यह 'May' से भी अधिक संकोची और बहुत विनम्र स्वभाव को दर्शाता है।\n\n**Example:**\nMight I smoke in here? (क्या मैं बहुत संकोच के साथ यहाँ धूम्रपान कर सकता हूँ?)\nMight I ask a question? (क्या मैं झिझकते हुए एक सवाल पूछ सकता हूँ?)\n\n**Identification Trick:**\nजब किसी ऐसे काम की अनुमति माँगी जा रही हो जो थोड़ा अजीब या संवेदनशील हो (जैसे धूम्रपान करना या किसी अजनबी की चीज़ माँगना), तो वहाँ संकोच व्यक्त करने के लिए **Might** का प्रयोग किया जाता है।"
+      },
+      {
+        "q": "He works hard so that he _______ succeed.",
+        "options": [
+          "should (चाहिए)",
+          "must (जरूर)",
+          "may (सके)",
+          "ought to (चाहिए)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** may (सके)\n\n**Grammar Rule:** जब कोई व्यक्ति किसी काम को किसी उद्देश्य (purpose) से करता है, तो उसे व्यक्त करने के लिए **may** का प्रयोग होता है। यदि वाक्य में **'so that'** (ताकि) का प्रयोग हो और उससे पहले Present Tense (जैसे works) हो, तो आगे वाले भाग में **may** का प्रयोग नियमतः किया जाता है।\n\n**Example:**\nHe works hard so that he may succeed. (वह कड़ी मेहनत करता है ताकि वह सफल हो सके।)\nWe run fast so that we may win. (हम तेज दौड़ते हैं ताकि हम जीत सकें।)\n\n**Identification Trick:**\nवाक्य के बीच में **'so that'** लगा हो और पहले हिस्से में Verb की V1/V5 फॉर्म (जैसे works, runs) हो, तो रिक्त स्थान में **may** का प्रयोग करें।"
+      },
+      {
+        "q": "Who _______ be my enemy here?",
+        "options": [
+          "can (सकता है)",
+          "should (चाहिए)",
+          "may (हो सकता है)",
+          "must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** may (हो सकता है)\n\n**Hint:** यहाँ मेरा दुश्मन कौन हो सकता है, इस बारे में बहुत अनिश्चितता और आश्चर्य व्यक्त किया जा रहा है।\n\n**Grammar Rule:** जब हम कोई ऐसा सवाल पूछते हैं जिसमें हमें बहुत अधिक अनिश्चितता (uncertainty) या आश्चर्य का भाव व्यक्त करना हो (जिसका जवाब हमें पता न हो), तो हम वहाँ **may** का प्रयोग करते हैं।\n\n**Example:**\nWho may be my enemy here? (यहाँ भला मेरा दुश्मन कौन हो सकता है?)\nWhere may she be now? (वह अब भला कहाँ हो सकती है?)\n\n**Identification Trick:**\nजब वाक्य \"Who\" या \"Where\" से शुरू हो रहा हो और उसमें एक अजीब सा आश्चर्य या अनिश्चितता हो, तो वहाँ **may** का प्रयोग किया जाता है।"
+      },
+      {
+        "q": "She _______ prefer to stay here.",
+        "options": [
+          "may (शायद)",
+          "can (सकती है)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** may (शायद)\n\n**Grammar Rule:** जब हम किसी व्यक्ति की पसंद या नापसंद के बारे में एक साधारण अंदाज़ा या संभावना (possibility) व्यक्त करते हैं, तो हम **may** का प्रयोग करते हैं। यह दर्शाता है कि शायद ऐसा होने की उम्मीद है।\n\n**Example:**\nShe may prefer to stay here. (शायद वह यहाँ ठहरना पसंद करे।)\nHe may prefer tea over coffee. (शायद वह कॉफी की तुलना में चाय पसंद करे।)\n\n**Identification Trick:**\nवाक्य में **'prefer'** (पसंद करना) शब्द दिया हो और कोई पक्का संकेत या मजबूरी न हो, तो सामान्य संभावना व्यक्त करने के लिए **may** का प्रयोग करें।"
+      },
+      {
+        "q": "The letter _______ be in my bag.",
+        "options": [
+          "can (हो सकता है)",
+          "should (चाहिए)",
+          "might (शायद हो)",
+          "must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** might (शायद हो)\n\n**Hint:** पत्र के बैग में होने की संभावना बहुत कम या हल्की है।\n\n**Grammar Rule:** जब हमें किसी चीज़ की बहुत ही हल्की या कमजोर संभावना (weak or mild possibility) बतानी हो, तो हम **might** का प्रयोग करते हैं। यहाँ बोलने वाले को पक्का यकीन नहीं है, वह बस एक छोटा सा अंदाज़ा लगा रहा है।\n\n**Example:**\nThe letter might be in my bag. (चिट्ठी शायद मेरे बैग में हो सकती है।)\nThe keys might be on the table. (चाबियाँ शायद मेज पर हो सकती हैं।)\n\n**Identification Trick:**\nजब हम कोई खोई हुई चीज़ ढूँढ रहे हों और पक्का यकीन न हो कि वह कहाँ है, तो बहुत हल्की संभावना बताने के लिए **might** का प्रयोग करते हैं।"
+      },
+      {
+        "q": "My brother _______ come late today.",
+        "options": [
+          "can (सकता है)",
+          "may (शायद)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** may (शायद)\n\n**Grammar Rule:** भविष्य में किसी साधारण घटना के घटने की सामान्य संभावना (realistic possibility) को बताने के लिए हम **may** का प्रयोग करते हैं। इसका मतलब होता है कि ऐसा होने के काफी अच्छे चांस हैं।\n\n**Example:**\nMy brother may come late today. (मेरा भाई शायद आज देर से आए।)\nFather may buy a new laptop. (पिताजी शायद एक नया लैपटॉप खरीदें।)\n\n**Identification Trick:**\nदैनिक जीवन की साधारण घटनाओं (जैसे लेट होना, आना, जाना) में अगर कोई अन्य रुकावट न दिखाई दे, तो सामान्य संभावना के लिए **may** सबसे सही विकल्प होता है।"
+      },
+      {
+        "q": "_______ you get success in your exams!",
+        "options": [
+          "Can (सकें)",
+          "Should (चाहिए)",
+          "May (शुभकामना / प्रार्थना)",
+          "Might (शायद)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** May (शुभकामना / प्रार्थना)\n\n**Hint:** परीक्षाओं में सफलता पाने के लिए दिल से शुभकामना या आशीर्वाद दिया जा रहा है।\n\n**Grammar Rule:** जब भी हम किसी के लिए दिल से कोई शुभकामना व्यक्त करते हैं, भगवान से प्रार्थना करते हैं, या कोई आशीर्वाद देते हैं, तो ऐसे वाक्यों की शुरुआत हमेशा **May** से की जाती है।\n\n**Example:**\nMay you get success in your exams! (मेरी शुभकामना है कि आप अपनी परीक्षाओं में सफल हों!)\nMay you have a happy journey! (आपकी यात्रा मंगलमय हो!)\n\n**Identification Trick:**\nअगर वाक्य के शुरुआत में खाली स्थान हो और वाक्य के सबसे अंत में विस्मयादिबोधक चिह्न (**!**) लगा हो, तो आँख बंद करके वहाँ **May** भरें। यह शुभकामना प्रकट करने की सबसे बड़ी पहचान है।"
+      },
+      {
+        "q": "What the thief says _______ be true, but it's unlikely.",
+        "options": [
+          "may (शायद)",
+          "should (चाहिए)",
+          "might (शायद ही)",
+          "must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** might (शायद ही)\n\n**Grammar Rule:** जब हमें किसी बात के सच होने की बहुत ही कम संभावना (weak possibility) दिखानी हो, तो हम **might** का प्रयोग करते हैं। चूँकि चोर की बात पर विश्वास करना बहुत कठिन होता है, इसलिए सच होने की संभावना बहुत कम होती है।\n\n**Example:**\nWhat the thief says might be true, but it's unlikely. (चोर जो कह रहा है वह शायद ही सच हो, पर इसकी उम्मीद बहुत कम है।)\nWhat he claims might be correct, but I doubt it. (वह जो दावा कर रहा है वह शायद ही सही हो, पर मुझे शक है।)\n\n**Identification Trick:**\nवाक्य में **'but it's unlikely'** (लेकिन इसकी संभावना बहुत कम है) लिखा हो, तो यह साफ़ इशारा है कि संभावना बहुत कम है। ऐसी स्थिति में हमेशा **might** का प्रयोग करें।"
+      },
+      {
+        "q": "_______ God bless you with a son!",
+        "options": [
+          "Can (सकें)",
+          "Should (चाहिए)",
+          "May (शुभकामना / प्रार्थना)",
+          "Might (शायद)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** May (शुभकामना / प्रार्थना)\n\n**Hint:** भगवान से की जा रही एक सुंदर प्रार्थना या आशीर्वाद व्यक्त किया जा रहा है।\n\n**Grammar Rule:** जब हम भगवान (God) से किसी के लिए प्रार्थना या आशीर्वाद माँगते हैं, तो ऐसे वाक्यों (Optative Sentences) की शुरुआत हमेशा **May** से होती है।\n\n**Example:**\nMay God bless you with a son! (भगवान करे आपको पुत्र की प्राप्ति हो!)\nMay God bless you with good health! (भगवान आपको अच्छी सेहत दे!)\n\n**Identification Trick:**\nवाक्य में **'God bless you'** लिखा हो और अंत में विस्मयादिबोधक चिह्न (**!**) लगा हो, तो खाली स्थान में हमेशा **May** आएगा।"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Round 4: Should & Ought to — सलाह, कर्तव्य और नैतिक जिम्मेदारी",
+    "summary": "इस round में 'Should' (advice, general duty, logical expectation) और 'Ought to' (moral/social duty — हमेशा 'to' के साथ आता है) सीखेंगे।",
+    "mcqs": [
+      {
+        "q": "We _______ love our country.",
+        "options": [
+          "can (सकते हैं)",
+          "might (शायद)",
+          "should (चाहिए)",
+          "may (शायद)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** जब हम अपने देश से प्रेम करने जैसे किसी सामान्य और आवश्यक नागरिक कर्तव्य (duty), अच्छी सीख, या सलाह की बात करते हैं, तो हम **should** का प्रयोग करते हैं।\n\n**Example:**\nWe should love our country. (हमें अपने देश से प्रेम करना चाहिए।)\nWe should respect our national flag. (हमें अपने राष्ट्रीय ध्वज का सम्मान करना चाहिए।)\n\n**Identification Trick:**\nदेश प्रेम, सच बोलना, या नियमों का पालन करने जैसी अच्छी बातें लिखी हों और खाली स्थान के बाद कोई 'to' न हो, तो सलाह या सामान्य कर्तव्य के रूप में **should** सबसे बेहतरीन विकल्प है।\n\n**Caution:**\nनैतिक कर्तव्यों के लिए 'Ought to' भी आता है, लेकिन 'Ought' के साथ हमेशा **to** लगा होना चाहिए। चूँकि इस वाक्य में खाली स्थान के तुरंत बाद कोई 'to' नहीं है, इसलिए यहाँ केवल **should** आ सकता है।"
+      },
+      {
+        "q": "We _______ to help the poor.",
+        "options": [
+          "should (चाहिए)",
+          "ought (चाहिए — नैतिक)",
+          "must (जरूर)",
+          "could (सकते)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** ought (चाहिए — नैतिक)\n\n**Grammar Rule:** जब हमारी कोई सामाजिक या नैतिक ज़िम्मेदारी (moral duty) होती है, जैसे गरीबों की मदद करना या बुजुर्गों की सेवा करना, तो हम **ought** का प्रयोग करते हैं। **Ought** की सबसे बड़ी विशेषता यह है कि यह हमेशा अपने बाद **to** लेता है।\n\n**Example:**\nWe ought to help the poor. (हमें गरीबों की मदद करनी चाहिए।)\nWe ought to care for old people. (हमें वृद्ध लोगों की देखभाल करनी चाहिए।)\n\n**Identification Trick:**\nखाली स्थान (blank space) के तुरंत बाद **to** लिखा हुआ देखें। पूरे मॉडल वर्ब्स में से केवल **ought** (और used) ही ऐसे शब्द हैं जिनके बाद 'to' आता है। 'should' या 'must' के बाद कभी 'to' नहीं आता।\n\n**Caution:**\n'Should' और 'Ought' दोनों का मतलब 'चाहिए' होता है। बस याद रखें: **ought + to** होता है, जबकि **should** के बाद सीधे क्रिया (V1) आती है।"
+      },
+      {
+        "q": "You _______ consult a doctor at once.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "might (शायद ही)",
+          "ought (चाहिए — नैतिक)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Hint:** डॉक्टर से सलाह लेने की एक ज़रूरी स्वास्थ्य परामर्श (medical advice) दी जा रही है।\n\n**Grammar Rule:** जब हम किसी व्यक्ति को कोई महत्वपूर्ण सलाह (advice) या सुझाव देते हैं (जैसे कि स्वास्थ्य या पढ़ाई के बारे में), तो हम **should** का प्रयोग करते हैं।\n\n**Example:**\nYou should consult a doctor at once. (तुम्हें तुरंत डॉक्टर से सलाह लेनी चाहिए।)\nYou should take rest. (तुम्हें आराम करना चाहिए।)\n\n**Identification Trick:**\nवाक्य में 'consult a doctor' (डॉक्टर से मिलना) या 'take medicine' (दवा लेना) जैसे स्वास्थ्य संबंधी सुझाव हों, तो वह एक स्पष्ट सलाह है। सलाह के लिए मुख्य रूप से **should** का ही प्रयोग होता है।"
+      },
+      {
+        "q": "We _______ respect our elders.",
+        "options": [
+          "ought (चाहिए — नैतिक)",
+          "might (शायद)",
+          "can (सकते)",
+          "shall (गे)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** ought (चाहिए — नैतिक)\n\n**Grammar Rule:** अपने बड़ों का सम्मान करना, माता-पिता की सेवा करना जैसी बातें शुद्ध रूप से हमारे नैतिक संस्कारों (moral values) से जुड़ी होती हैं। इन नैतिक कर्तव्यों को दर्शाने के लिए अंग्रेजी में **ought** का प्रयोग किया जाता है, जिसके साथ 'to' आता है (ought to)।\n\n**Example:**\nWe ought to respect our elders. (हमें अपने बड़ों का सम्मान करना चाहिए।)\nWe ought to obey our teachers. (हमें अपने शिक्षकों की आज्ञा माननी चाहिए।)\n\n**Identification Trick:**\nजब वाक्य में 'respect our elders' (बड़ों का आदर करना) जैसा कोई गहरा नैतिक कर्तव्य या संस्कार हो, तो विकल्पों में से हमेशा **ought** को प्राथमिकता दें।"
+      },
+      {
+        "q": "You _______ sit properly in the class.",
+        "options": [
+          "may (शायद)",
+          "should (चाहिए)",
+          "might (शायद ही)",
+          "ought (चाहिए — नैतिक)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Hint:** कक्षा के अनुशासन से जुड़ा निर्देश या सीख दी जा रही है।\n\n**Grammar Rule:** स्कूल, क्लास, या रोज़मर्रा के अनुशासन (discipline) से जुड़े सामान्य निर्देशों या नियमों को समझाने के लिए हम **should** का प्रयोग करते हैं। यह एक दोस्ताना और ज़रूरी सलाह का काम करता है।\n\n**Example:**\nYou should sit properly in the class. (तुम्हें क्लास में ठीक से बैठना चाहिए।)\nYou should listen to the teacher. (तुम्हें शिक्षक की बात सुननी चाहिए।)\n\n**Identification Trick:**\nयह एक क्लासरूम निर्देश है। चूंकि खाली स्थान के तुरंत बाद 'to' नहीं लिखा है, इसलिए 'ought' का विकल्प नहीं आ सकता। अनुशासन और सीख के लिए यहाँ **should** ही सबसे सटीक है।"
+      },
+      {
+        "q": "He _______ to obey the law.",
+        "options": [
+          "should (चाहिए)",
+          "ought (चाहिए — नैतिक)",
+          "must (जरूर)",
+          "could (सकता)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** ought (चाहिए — नैतिक)\n\n**Grammar Rule:** देश के नियमों और कानूनों (laws) का पालन करना हर नागरिक का एक महत्वपूर्ण सामाजिक और नैतिक कर्तव्य है। नैतिक कर्तव्यों को बताने के लिए हम **ought** का प्रयोग करते हैं।\n\n**Example:**\nHe ought to obey the law. (उसे कानून का पालन करना चाहिए।)\nWe ought to keep our streets clean. (हमें अपनी गलियों को साफ रखना चाहिए।)\n\n**Identification Trick:**\nवाक्य में खाली स्थान के तुरंत बाद **to** शब्द को ध्यान से देखें। 'should', 'must' और 'could' के साथ कभी भी 'to' नहीं आता। केवल **ought** ही ऐसा मॉडल वर्ब है जो अपने बाद 'to' लेता है। इसलिए यहाँ केवल **ought** ही सही होगा।"
+      },
+      {
+        "q": "You _______ take your medicine regularly.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "might (शायद ही)",
+          "can (सकते)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Hint:** नियमित दवाइयाँ लेने की एक महत्वपूर्ण सलाह दी जा रही है।\n\n**Grammar Rule:** स्वास्थ्य (health) से जुड़ी कोई भी ज़रूरी सलाह या निर्देश देने के लिए हम हमेशा **should** का प्रयोग करते हैं। यह व्यक्ति की भलाई के लिए दी जाने वाली सलाह को दर्शाता है।\n\n**Example:**\nYou should take your medicine regularly. (तुम्हें अपनी दवा नियमित रूप से लेनी चाहिए।)\nYou should sleep early. (तुम्हें जल्दी सोना चाहिए।)\n\n**Identification Trick:**\nवाक्य में 'medicine regularly' (नियमित दवा) जैसी स्वास्थ्य से जुड़ी भलाई की बात की गई हो, तो वह एक आवश्यक सलाह होती है, जिसके लिए **should** सबसे बेहतरीन है।"
+      },
+      {
+        "q": "We _______ keep our promise.",
+        "options": [
+          "should (चाहिए)",
+          "might (शायद)",
+          "can (सकते)",
+          "may (शायद)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** अपना वादा निभाना एक बहुत ही अच्छी आदत और सामान्य नैतिक कर्तव्य (general duty) माना जाता है। ऐसे सामान्य कर्तव्य या अच्छी आदतों को दर्शाने के लिए हम **should** का प्रयोग करते हैं।\n\n**Example:**\nWe should keep our promise. (हमें अपना वादा निभाना चाहिए।)\nWe should always tell the truth. (हमें हमेशा सच बोलना चाहिए।)\n\n**Identification Trick:**\n'Keep our promise' (वादा निभाना) जैसी अच्छी बातें सामाजिक कर्तव्यों में आती हैं। खाली स्थान के बाद 'to' न होने के कारण **should** ही यहाँ सबसे उपयुक्त उत्तर है।"
+      },
+      {
+        "q": "Students _______ to attend classes regularly.",
+        "options": [
+          "should (चाहिए)",
+          "ought (चाहिए — नैतिक)",
+          "must (जरूर)",
+          "could (सकते)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** ought (चाहिए — नैतिक)\n\n**Grammar Rule:** स्कूल में रोज़ उपस्थित होना विद्यार्थियों का एक बहुत ही महत्वपूर्ण कर्तव्य और ज़िम्मेदारी है। इस प्रकार के विद्यार्थी-कर्तव्यों को दर्शाने के लिए **ought** का प्रयोग किया जाता है, जो अपने बाद हमेशा **to** लेता है।\n\n**Example:**\nStudents ought to attend classes regularly. (विद्यार्थियों को नियमित रूप से अपनी कक्षाओं में उपस्थित होना चाहिए।)\nStudents ought to respect their teachers. (विद्यार्थियों को अपने शिक्षकों का आदर करना चाहिए।)\n\n**Identification Trick:**\nवाक्य में खाली स्थान के ठीक बाद **to** शब्द लिखा हुआ है। चूँकि 'should', 'must' और 'could' के बाद कभी 'to' नहीं लगाया जाता, इसलिए यहाँ आँख बंद करके **ought** का चयन करें।"
+      },
+      {
+        "q": "They should leave _______ once.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "by"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** at\n\n**Hint:** खाली स्थान में सही संबंधसूचक अव्यय (preposition) भरना है ताकि 'तुरंत' का अर्थ निकल सके।\n\n**Grammar Rule:** अंग्रेजी भाषा में **'At once'** एक निश्चित और बहुत प्रसिद्ध मुहावरा (fixed phrase) है, जिसका अर्थ होता है 'तुरंत' या 'इसी वक्त' (immediately)। इस मुहावरे में 'once' से पहले हमेशा preposition **at** का ही प्रयोग किया जाता है।\n\n**Example:**\nThey should leave at once. (उन्हें तुरंत यहाँ से चले जाना चाहिए।)\nDo this work at once. (यह काम तुरंत करो।)\n\n**Identification Trick:**\nवाक्य के अंत में **'_______ once'** दिखे और पूरे वाक्य का मतलब 'तुरंत' निकल रहा हो, तो हमेशा **at** भरें। 'At once' एक साथ आने वाला जोड़ा है।"
+      },
+      {
+        "q": "You _______ not waste your time.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "can (सकते)",
+          "might (शायद ही)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** जब हम किसी को कोई गलत काम 'न करने' की एक अच्छी सीख या सलाह (advice) देते हैं, तो हम **should not** का प्रयोग करते हैं। समय बर्बाद न करने की सलाह बच्चों को दी जाने वाली सबसे बुनियादी सलाह है।\n\n**Example:**\nYou should not waste your time. (तुम्हें अपना समय बर्बाद नहीं करना चाहिए।)\nYou should not play in the rain. (तुम्हें बारिश में नहीं खेलना चाहिए।)\n\n**Identification Trick:**\n'not waste your time' (समय बर्बाद न करना) जैसी प्रसिद्ध और ज़रूरी सीख वाले वाक्य में हमेशा सलाह के लिए **should** का प्रयोग किया जाता है।"
+      },
+      {
+        "q": "She _______ to be more careful while driving.",
+        "options": [
+          "should (चाहिए)",
+          "ought (चाहिए — नैतिक)",
+          "must (जरूर)",
+          "will (गी)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** ought (चाहिए — नैतिक)\n\n**Grammar Rule:** गाड़ी चलाते समय सावधानी रखना हर नागरिक की सुरक्षा और नैतिक ज़िम्मेदारी है। जब वाक्य में कोई सामाजिक या नैतिक कर्तव्य दर्शाया जाए और खाली स्थान के बाद **to** हो, तो हम **ought** का प्रयोग करते हैं।\n\n**Example:**\nShe ought to be more careful while driving. (उसे गाड़ी चलाते समय अधिक सावधान रहना चाहिए।)\nWe ought to drive slowly in crowded areas. (हमें भीड़भाड़ वाले इलाकों में गाड़ी धीरे चलानी चाहिए।)\n\n**Identification Trick:**\nखाली स्थान के ठीक बाद **to** शब्द लिखा हुआ है। चूँकि 'should', 'must' और 'will' के बाद सीधे क्रिया का मूल रूप आता है और 'to' नहीं लगाया जा सकता, इसलिए यहाँ केवल **ought** ही सही बैठता है।"
+      },
+      {
+        "q": "We _______ speak the truth.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "can (सकते)",
+          "might (शायद ही)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** सच बोलना (speak the truth) एक सार्वभौमिक अच्छी आदत और बुनियादी नैतिक कर्तव्य है। ऐसी जीवन की अच्छी आदतों और सीखों को सामान्य रूप से बताने के लिए हम **should** का प्रयोग करते हैं।\n\n**Example:**\nWe should speak the truth. (हमें सच बोलना चाहिए।)\nWe should never tell a lie. (हमें कभी झूठ नहीं बोलना चाहिए।)\n\n**Identification Trick:**\n'Speak the truth' जैसी महान सीख वाले वाक्य में, जब कोई 'to' खाली स्थान के बाद न हो, तो सामान्य नैतिक सलाह के लिए हमेशा **should** भरें।"
+      },
+      {
+        "q": "You _______ be ashamed of your behavior.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "can (सकते)",
+          "ought to (चाहिए — नैतिक)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** जब हम किसी व्यक्ति को उसके गलत आचरण या बुरे व्यवहार के लिए कड़ी सीख या फटकार (reprimand/strong advice) देते हैं, तो हम वहाँ **should** का प्रयोग करते हैं। यह दर्शाता है कि उसे अपने व्यवहार पर ध्यान देना चाहिए।\n\n**Example:**\nYou should be ashamed of your behavior. (तुम्हें अपने व्यवहार पर शर्म आनी चाहिए।)\nYou should apologize for your mistakes. (तुम्हें अपनी गलतियों के लिए माफ़ी माँगनी चाहिए।)\n\n**Identification Trick:**\nवाक्य में 'be ashamed of' (शर्मिंदा होना) जैसी व्यवहार से जुड़ी डाँट या सीख का भाव हो, तो वहाँ मुख्य रूप से **should** का प्रयोग किया जाता है।\n\n**Caution:**\nविकल्पों में 'ought to' भी है, लेकिन वाक्य में खाली स्थान के तुरंत बाद 'be' लिखा हुआ है। यदि हम 'ought to' चुनेंगे तो वाक्य 'You ought to be...' बन जाएगा जो व्याकरण के अनुसार तो सही है, लेकिन सामान्यतः किसी डाँट या फटकार वाली सीख के लिए **should** को ही सर्वोपरि माना जाता है।"
+      },
+      {
+        "q": "Children _______ obey their parents.",
+        "options": [
+          "should (चाहिए)",
+          "might (शायद)",
+          "can (सकते)",
+          "may (शायद)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** बच्चों को माता-पिता की आज्ञा मानना जैसी बहुत बुनियादी और पारिवारिक सीख (general family duties) देने के लिए हम **should** का प्रयोग करते हैं। यह बच्चों के अच्छे संस्कारों का हिस्सा है।\n\n**Example:**\nChildren should obey their parents. (बच्चों को अपने माता-पिता की आज्ञा माननी चाहिए।)\nChildren should respect their teachers. (बच्चों को अपने शिक्षकों का सम्मान करना चाहिए।)\n\n**Identification Trick:**\n'Obey their parents' (माता-पिता का कहना मानना) बच्चों के लिए एक बहुत अच्छी सीख है। वाक्य में कोई 'to' नहीं है, इसलिए सीख और कर्तव्य के रूप में **should** ही यहाँ सबसे उपयुक्त उत्तर है।"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Round 5: Will, Would & Must — Future, Polite Offer और Compulsion",
+    "summary": "इस round में 'Will' (future, promise, determination), 'Would' (polite offer, hypothetical, indirect speech) और 'Must' (compulsion, strict duty, prohibition) सीखेंगे।",
+    "mcqs": [
+      {
+        "q": "I _______ be 25 years old next month.",
+        "options": [
+          "shall (गा/गे/गी)",
+          "will (गा/गे/गी)",
+          "would (होंगे)",
+          "should (चाहिए)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** will (गा/गे/गी)\n\n**Grammar Rule:** आने वाले समय (Future) की किसी भी सामान्य बात या पक्की घटना को बताने के लिए हम **will** का उपयोग करते हैं। आजकल की English (Modern English) में I और We के साथ भी 'will' का उपयोग बिल्कुल सही और सामान्य माना जाता है।\n\n**Example:** I will be 25 years old next month. (मैं अगले महीने 25 साल का हो जाऊँगा।)\nNext week is my birthday, so I will be 13 years old. (अगले हफ्ते मेरा जन्मदिन है, तो मैं 13 साल का हो जाऊँगा।)\n\n**Identification Trick:** वाक्य में **'next month'** (अगला महीना), 'tomorrow' या 'next week' जैसे भविष्य दिखाने वाले शब्द हों, तो वहाँ 'will' लगाएँ."
+      },
+      {
+        "q": "_______ you like some tea?",
+        "options": [
+          "Will (क्या आप)",
+          "Would (क्या आप पसंद करेंगे)",
+          "Should (चाहिए)",
+          "Must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Would (क्या आप पसंद करेंगे)\n\n**Hint:** वाक्य में प्यार और विनम्रता से सामने वाले को चाय पीने का प्रस्ताव (Polite Offer) दिया जा रहा है।\n\n**Grammar Rule:** जब हमें किसी मेहमान या मित्र को बहुत आदर और विनम्रता के साथ कुछ खाने-पीने या मदद का प्रस्ताव देना हो, तो हम हमेशा **Would** का प्रयोग करते हैं। **'Would you like...?'** सबसे सभ्य और मीठा तरीका है।\n\n**Example:** Would you like some tea? (क्या आप थोड़ी चाय पसंद करेंगे?)\nWould you like some cold drink or water? (क्या आप कोल्ड ड्रिंक या पानी लेना पसंद करेंगे?)\n\n**Identification Trick:** वाक्य में **'like some...'** (जैसे like some tea/coffee) लिखा हो और अंत में प्रश्नवाचक (?) चिह्न हो, तो **Would** का उपयोग करें।\n\n**Caution:** 'Will' और 'Would' दोनों से सवाल पूछे जा सकते हैं, लेकिन **'Would'** हमेशा ज़्यादा polite (विनम्र) और आदरणीय माना जाता है। मेहमानों के लिए हमेशा 'Would' चुनें."
+      },
+      {
+        "q": "I _______ finish my work by tonight.",
+        "options": [
+          "will (जरूर करूँगा)",
+          "may (शायद)",
+          "should (चाहिए)",
+          "might (शायद ही)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** will (जरूर करूँगा)\n\n**Grammar Rule:** जब हमें कोई पक्का इरादा (firm determination) या कोई वादा (promise) दिखाना हो, तो **will** का उपयोग करते हैं। 'will' लगाने से बात में पक्कापन आ जाता है कि \"मैं यह काम ज़रूर करूँगा!\"\n\n**Example:** I will finish my work by tonight. (मैं आज रात तक अपना काम ज़रूर पूरा कर लूँगा।)\nI will study for 5 hours today! (मैं आज हर हाल में 5 घंटे पढ़ाई करूँगा ही!)\n\n**Identification Trick:** वाक्य में जब काम को पूरे विश्वास और निश्चितता के साथ पूरा करने का मूड दिखे, तो वहाँ 'will' लगाएँ."
+      },
+      {
+        "q": "You _______ not park here.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "must (मनाही)",
+          "might (शायद ही)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** must (मनाही)\n\n**Grammar Rule:** जब किसी काम को करने की **सख्त मनाही (strict prohibition)** हो, यानी नियम या कानून के तहत वह काम करना अपराध हो या खतरनाक हो, तो हम **must not** (must) का प्रयोग करते हैं। यह सलाह नहीं, बल्कि एक सख्त आदेश होता है।\n\n**Example:** You must not park here. (तुम्हें यहाँ गाड़ी खड़ी करने की बिल्कुल मनाही है।)\nYou must not drive on the wrong side. (तुम्हें बिल्कुल भी गलत दिशा में गाड़ी नहीं चलानी चाहिए।)\n\n**Identification Trick:** वाक्य में 'not park here', 'No Parking' या सुरक्षा व नियमों से जुड़ी बातें हों, तो वहाँ **must** का चुनाव करें।\n\n**Caution:** 'Should not' और 'Must not' में अंतर समझें:\n**Should not:** \"झूठ मत बोलो\" (एक अच्छी सलाह है, जिसे मानना या न मानना आपकी मर्ज़ी है)।\n**Must not:** \"रेलवे ट्रैक पर मत चलो\" (सख्त मनाही है, क्योंकि यहाँ जान का खतरा या कानूनी कार्रवाई हो सकती है)।"
+      },
+      {
+        "q": "She said she _______ come tomorrow.",
+        "options": [
+          "will (आएगी)",
+          "would (आएगी — reported)",
+          "shall (गी)",
+          "may (शायद)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** would (आएगी — reported)\n\n**Grammar Rule:** जब कोई वाक्य Past Tense (भूतकाल) से शुरू होता है (जैसे: 'She said' या 'He told'), तो उसके आगे आने वाला 'will' बदलकर **would** हो जाता है। Direct-Indirect speech के नियम के अनुसार, बीते समय में कही गई भविष्य की बात के लिए 'would' का उपयोग करते हैं।\n\n**Example:** She said she would come tomorrow. (उसने कहा था कि वह कल आएगी।)\nMom said that she would make kheer today. (मम्मी ने कहा था कि वह आज खीर बनाएँगी।)\n\n**Identification Trick:** वाक्य के शुरुआत में **'said that'** या **'told'** (Past Tense) दिखे, तो खाली स्थान में 'will' नहीं बल्कि **would** लगाएँ."
+      },
+      {
+        "q": "_______ you mind closing the door?",
+        "options": [
+          "Will (क्या आप)",
+          "Should (चाहिए)",
+          "Would (कृपया)",
+          "Must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Would (कृपया)\n\n**Grammar Rule:** जब हमें किसी से बहुत आदर और विनम्रता के साथ कोई अनुरोध (polite request) करना हो, तो हम **'Would you mind + V-ing...?'** ढाँचे का उपयोग करते हैं। इसका हिंदी में अर्थ होता है— \"क्या आपको कोई कष्ट या आपत्ति होगी यदि आप...?\"\n\n**Example:** Would you mind closing the door? (क्या आप दरवाज़ा बंद करने का कष्ट करेंगे?)\nWould you mind giving me your pen for a minute? (क्या आप मुझे एक मिनट के लिए अपना पेन देने का कष्ट करेंगे?)\n\n**Identification Trick:** वाक्य में blank के बाद **'you mind'** और उसके बाद क्रिया का **-ing रूप** (V-ing, जैसे closing, giving, opening) दिखे, तो खाली स्थान में हमेशा **Would** लगाएँ."
+      },
+      {
+        "q": "We _______ obey the rules of the school.",
+        "options": [
+          "should (चाहिए)",
+          "must (जरूर — अनिवार्य)",
+          "can (सकते)",
+          "may (शायद)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** must (जरूर — अनिवार्य)\n\n**Grammar Rule:** जब कोई कर्तव्य, नियम या कानून बहुत ज़रूरी और **अनिवार्य (mandatory)** हो, जिसका पालन न करने पर सज़ा या जुर्माना हो सकता है, तो हम **must** का उपयोग करते हैं।\n\n**Example:** We must obey the rules of the school. (हमें स्कूल के नियमों का पालन ज़रूर करना चाहिए।)\nYou must come to school on time! (तुम्हें स्कूल समय पर आना ही होगा!)\n\n**Identification Trick:** वाक्य में **'rules'** (नियम), **'laws'** (कानून) या **'obey'** (आज्ञा मानना) जैसे शब्द हों, तो वहाँ **must** लगाएँ।\n\n**Caution:** 'Should' और 'Must' में अंतर समझें:\n**Should:** \"हमें रोज़ सुबह जल्दी उठना चाहिए\" (यह केवल एक अच्छी सलाह है)।\n**Must:** \"हमें ट्रैफिक सिग्नल लाल होने पर रुकना चाहिए\" (यह कानून है, अनिवार्य है)।"
+      },
+      {
+        "q": "I _______ help you if I could.",
+        "options": [
+          "will (गा)",
+          "would (गा — काल्पनिक)",
+          "shall (गा)",
+          "must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** would (गा — काल्पनिक)\n\n**Grammar Rule:** काल्पनिक वाक्यों (Hypothetical Sentences) में, जब हम ऐसी बात करते हैं जो सच नहीं है बल्कि केवल एक कोरी कल्पना है, तो 'if' वाले भाग में Past Tense (जैसे: could, had, were) आता है और दूसरे भाग में हमेशा **would + V1** का प्रयोग होता है।\n\n**Example:** I would help you if I could. (अगर मैं कर पाता, तो मैं तुम्हारी मदद ज़रूर करता।)\nIf I were a king, I would buy a big palace. (अगर मैं राजा होता, तो मैं एक बड़ा महल खरीदता।)\n\n**Identification Trick:** वाक्य में **'if'** के साथ **Past Tense** (जैसे could, had, V2) दिखे, तो दूसरे हिस्से में खाली स्थान पर हमेशा **would** लगाएँ."
+      },
+      {
+        "q": "When he was a child, he _______ often play with dolls.",
+        "options": [
+          "will (गा)",
+          "would (करता था)",
+          "should (चाहिए)",
+          "could (सकता था)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** would (करता था)\n\n**Grammar Rule:** भूतकाल (Past) की किसी पुरानी आदत या बार-बार किए जाने वाले काम (past habit) को बताने के लिए हम **would** का उपयोग करते हैं। यहाँ 'would' का मतलब 'used to' (किया करता था) जैसा होता है।\n\n**Example:** When he was a child, he would often play with dolls. (जब वह बच्चा था, तो अक्सर गुड़ियों से खेला करता था।)\nWhen I was in class 3, I would run all day. (जब मैं कक्षा 3 में था, तो मैं दिनभर दौड़ा करता था।)\n\n**Identification Trick:** वाक्य में **'When he was a child'** (जब वह बच्चा था) जैसी पास्ट की बात हो और साथ में **'often'** (अक्सर) या **'always'** हो, तो वहाँ **would** लगाएँ."
+      },
+      {
+        "q": "We _______ die one day.",
+        "options": [
+          "would (होगा)",
+          "must (जरूर)",
+          "will (होगा — निश्चित)",
+          "may (शायद)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** will (होगा — निश्चित)\n\n**Grammar Rule:** भविष्य में होने वाली ऐसी बातें जो 100% पक्की और निश्चित हैं, जिन्हें कोई टाल नहीं सकता (अटल सत्य या Universal Truth), उन्हें बताने के लिए हम **will** का उपयोग करते हैं।\n\n**Example:** We will die one day. (हम सब एक दिन मरेंगे।)\nThe sun will rise in the morning. (सूरज सुबह उगेगा ही उगेगा।)\n\n**Identification Trick:** जब वाक्य में किसी ऐसे सत्य की बात हो जो भविष्य में होकर ही रहेगा (जैसे: die one day), तो वहाँ **will** लगाएँ."
+      },
+      {
+        "q": "All students _______ wear the school uniform.",
+        "options": [
+          "should (चाहिए)",
+          "must (अनिवार्य)",
+          "may (शायद)",
+          "can (सकते)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** must (अनिवार्य)\n\n**Grammar Rule:** जब कोई नियम या कर्तव्य बिल्कुल **अनिवार्य (mandatory/compulsory)** हो, जिसमें मर्जी चलाने का कोई मौका न हो (जैसे स्कूल के नियम या परीक्षा की शर्तें), तो हम **must** का प्रयोग करते हैं।\n\n**Example:** All students must wear the school uniform. (सभी छात्रों को स्कूल की वर्दी पहनना अनिवार्य है।)\nYou must carry your admit card. (तुम्हें अपना एडमिट कार्ड लाना ही होगा।)\n\n**Identification Trick:** वाक्य में **'All students'** और **'school uniform'** जैसी स्कूल अनुशासन या सख्त नियमों की बात हो, तो वहाँ **must** चुनें."
+      },
+      {
+        "q": "If I won the lottery, I _______ build a hospital.",
+        "options": [
+          "will (बनाऊँगा)",
+          "shall (गा)",
+          "would (बनवाता — काल्पनिक)",
+          "must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** would (बनवाता — काल्पनिक)\n\n**Grammar Rule:** जब हम कोई काल्पनिक या असंभव स्थिति सोचते हैं (जैसे लॉटरी जीतना या उड़ना), तो 'If' वाले भाग में Past Tense (V2, जैसे won) आता है और उसके परिणाम वाले दूसरे भाग में हमेशा **would + V1** का प्रयोग होता है।\n\n**Example:** If I won the lottery, I would build a hospital. (अगर मैं लॉटरी जीत जाता, तो मैं एक अस्पताल बनवाता।)\nIf I flew like a bird, I would travel the world. (अगर मैं पक्षी की तरह उड़ पाता, तो पूरी दुनिया घूमता।)\n\n**Identification Trick:** वाक्य में **'If'** के तुरंत बाद क्रिया का दूसरा रूप (**V2** / Past Tense जैसे won, played, were) हो, तो आगे वाले blank में **would** लगाएँ."
+      },
+      {
+        "q": "We _______ respect our national flag.",
+        "options": [
+          "should (चाहिए)",
+          "must (जरूर — अनिवार्य)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** must (जरूर — अनिवार्य)\n\n**Grammar Rule:** जब कोई नैतिक, सामाजिक या नागरिक कर्तव्य बहुत ही गंभीर और **अनिवार्य (mandatory duty)** हो (जैसे तिरंगे या संविधान का सम्मान), जिसे बिना किसी बहाने के निभाना ही हो, तो वहाँ **must** का प्रयोग किया जाता है।\n\n**Example:** We must respect our national flag. (हमें अपने राष्ट्रीय ध्वज का सम्मान हर हाल में करना ही चाहिए।)\nWe must stand up during the national anthem. (राष्ट्रगान के समय हमें ज़रूर खड़ा होना चाहिए।)\n\n**Identification Trick:** वाक्य में जब **'national flag'** (तिरंगा), 'constitution' (संविधान) या 'country' (देश) का सम्मान करने की बात हो, तो आँख बंद करके **must** लगाएँ."
+      },
+      {
+        "q": "He said that he _______ do it.",
+        "options": [
+          "will (गा)",
+          "would (गा — reported)",
+          "shall (गे)",
+          "must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** would (गा — reported)\n\n**Grammar Rule:** अगर वाक्य की शुरुआत Past Tense (जैसे: He said that...) से होती है, तो उसके बाद वाले वाक्य में 'will' या 'shall' की जगह हमेशा **would** का उपयोग किया जाता है।\n\n**Example:** He said that he would do it. (उसने कहा था कि वह यह काम करेगा।)\nRaju said that he would bring his cricket bat today. (राजू ने कहा था कि वह आज अपना क्रिकेट बैट लाएगा।)\n\n**Identification Trick:** वाक्य में **'said that'** या **'told that'** दिखे, तो उसके आगे आने वाले blank में हमेशा **would** ही भरें."
+      },
+      {
+        "q": "You _______ do as you are told.",
+        "options": [
+          "should (चाहिए)",
+          "must (जरूर — हुक्म)",
+          "can (सकते)",
+          "may (शायद)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** must (जरूर — हुक्म)\n\n**Grammar Rule:** जब कोई बड़ी सत्ता (जैसे माता-पिता, शिक्षक या अधिकारी) कोई सख्त आदेश या निर्देश दे जिसे मानना बिल्कुल अनिवार्य हो, तो हम **must** का उपयोग करते हैं। यह आज्ञापालन की अनिवार्यता (compulsion) को दर्शाता है।\n\n**Example:** You must do as you are told. (तुम्हें वही करना होगा जो तुमसे कहा गया है।)\nYou must clean your room right now! (तुम्हें अभी के अभी अपना कमरा साफ़ करना ही होगा!)\n\n**Identification Trick:** वाक्य में **'do as you are told'** (वही करो जो कहा गया है) जैसा सख्त हुक्म दिखाई दे, तो वहाँ **must** का प्रयोग करें."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Round 6: Need, Dare & Used to — Semi-Modals / Marginal Modals",
+    "summary": "इस round में 'Need' (जरूरत), 'Dare' (हिम्मत) और 'Used to' (पुरानी आदत) — ये तीनों Main Verb और Helping Verb दोनों का काम करते हैं।",
+    "mcqs": [
+      {
+        "q": "Identify the function of 'need' in the sentence: 'I need some money.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Participle (कृदंत रूप)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** 'Need' एक **Semi-Modal Verb** है (यानी यह Helping Verb और Main Verb दोनों का काम करता है)। जब वाक्य में 'need' के तुरंत बाद कोई Noun या Object (जैसे: some money, a pen) आता है और कोई अन्य मुख्य क्रिया नहीं होती, तब 'need' खुद **Main Verb (मुख्य क्रिया)** का काम करता है।\n\n**Example:** I need some money. (मुझे कुछ पैसों की ज़रूरत है।)\nI need a pen. (मुझे एक पेन की ज़रूरत है।)\n\n**Identification Trick:** वाक्य में 'need' के बाद कोई दूसरी क्रिया (verb) न हो और सीधे कोई संज्ञा (Noun जैसे money, book, car) लिखी हो, तो 'need' वहाँ **Main Verb** होता है."
+      },
+      {
+        "q": "He _______ not go there; it is not necessary.",
+        "options": [
+          "needs",
+          "need",
+          "needing",
+          "needed to"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** need\n\n**Grammar Rule:** जब 'need' का प्रयोग **Helping Verb (सहायक क्रिया)** की तरह नकारात्मक (negative) वाक्य में 'not' के साथ किया जाता है, तब कर्ता (Subject) एकवचन (He, She, It) होने पर भी 'need' में **'s' नहीं लगाया जाता**। यह हमेशा **need not** रहता है (needs not नहीं होता)।\n\n**Example:** He need not go there. (उसे वहाँ जाने की कोई ज़रूरत नहीं है।)\nToday is Sunday, so you need not wake up early. (आज रविवार है, इसलिए तुम्हें सुबह जल्दी उठने की ज़रूरत नहीं है।)\n\n**Identification Trick:** वाक्य में blank के ठीक बाद **'not + V1'** (जैसे not go, not do) दिखे, तो समझ जाएँ कि यहाँ 'need' हेल्पिंग वर्ब है। बिना 's' वाला **need** ही चुनें।\n\n**Caution:** ध्यान रखें कि:\n**Main Verb:** He **needs** to go. (यहाँ 'needs' मुख्य क्रिया है, इसलिए 's' और 'to' दोनों लगे हैं।)\n**Helping Verb:** He **need** not go. (नकारात्मक हेल्पिंग वर्ब में 's' और 'to' दोनों हट जाते हैं।)"
+      },
+      {
+        "q": "The train is very late. So you ______ drive very fast.",
+        "options": [
+          "must not (मनाही)",
+          "need not (जरूरत नहीं)",
+          "cannot (नहीं सकते)",
+          "should not (सलाह)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** need not (जरूरत नहीं)\n\n**Grammar Rule:** जब किसी कार्य को करने की कोई **आवश्यकता या मजबूरी न हो (absence of necessity)**, तो हम **need not** का प्रयोग करते हैं। इसका मतलब है कि काम करना ज़रूरी नहीं है, पर आप चाहें तो कर सकते हैं।\n\n**Example:** So you need not drive very fast. (इसलिए तुम्हें बहुत तेज़ गाड़ी चलाने की ज़रूरत नहीं है।)\nTomorrow is a holiday, so you need not study tonight. (कल छुट्टी है, इसलिए तुम्हें आज रात पढ़ने की ज़रूरत नहीं है।)\n\n**Identification Trick:** वाक्य में जब कोई ऐसी स्थिति हो जिससे लगे कि काम करने की कोई जल्दी या आवश्यकता नहीं है (जैसे: ट्रेन लेट होना, छुट्टी होना), तो वहाँ **need not** लगाएँ।\n\n**Caution:** **Must not** और **Need not** में अंतर समझें:\n**Must not:** सख्त मनाही दिखाता है, जहाँ काम करने से खतरा या नुकसान हो (जैसे: You must not touch fire).\n**Need not:** केवल ज़रूरत की कमी दिखाता है, जहाँ कोई खतरा नहीं होता (जैसे: You need not bring an umbrella because it's sunny)."
+      },
+      {
+        "q": "Identify the function of 'dare' in the sentence: 'How dare you touch me?'",
+        "options": [
+          "Main Verb (मुख्य क्रिया)",
+          "Helping Verb (सहायक क्रिया)",
+          "Noun (संज्ञा)",
+          "Adjective (विशेषण)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Helping Verb (सहायक क्रिया)\n\n**Grammar Rule:** 'Dare' एक **Semi-Modal Verb** है। जब 'dare' का प्रयोग प्रश्नवाचक (interrogative) वाक्यों में बिना 'to' के सीधे किसी मुख्य क्रिया (जैसे: touch, speak) से पहले किया जाता है, तो यह **Helping Verb (सहायक क्रिया)** के रूप में काम करता है।\n\n**Example:** How dare you touch me? (तुम्हारी मुझे छूने की हिम्मत कैसे हुई?)\nHow dare you speak to my father like that? (तुम्हारी मेरे पिताजी से इस तरह बात करने की हिम्मत कैसे हुई?)\n\n**Identification Trick:** वाक्य की शुरुआत में **'How dare you...'** लिखा हो और उसके बाद सीधे कोई क्रिया (बिना to के, जैसे touch, speak) हो, तो वहाँ 'dare' हमेशा **Helping Verb** होता है."
+      },
+      {
+        "q": "They ______ not oppose us.",
+        "options": [
+          "dare (हिम्मत)",
+          "dares (हिम्मत — M.V.)",
+          "daring (साहसी)",
+          "dared to (हिम्मत की)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** dare (हिम्मत)\n\n**Hint:** वाक्य में साहस या हिम्मत की कमी (Lack of courage) को दर्शाने का संकेत दिया गया है।\n\n**Grammar Rule:** जब 'dare' का प्रयोग नकारात्मक वाक्य में 'not' के साथ **Helping Verb** के रूप में होता है, तो कर्ता (Subject) चाहे Singular हो या Plural, 'dare' में कभी भी **'s' नहीं जोड़ा जाता**। यह हमेशा **dare not** रहता है (dares not नहीं होता)।\n\n**Example:** They dare not oppose us. (उनमें हमारा विरोध करने की हिम्मत नहीं है।)\nHe dare not go near the big dog. (उसकी हिम्मत नहीं है कि वह बड़े कुत्ते के पास जाए।)\n\n**Identification Trick:** वाक्य में blank के ठीक बाद **'not'** और क्रिया का पहला रूप (**V1** जैसे oppose, go) लगा हो, तो बिना 's' वाला **dare** चुनें."
+      },
+      {
+        "q": "Identify the function of 'dared' in: 'I dared to call him a fool.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Participle (कृदंत रूप)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** जब 'dare' या 'dared' के बाद **'to + V1'** (जैसे: to call, to go) लगा होता है, तो 'dare' हमेशा **Main Verb (मुख्य क्रिया)** का काम करता है। चूँकि यहाँ यह मुख्य क्रिया है, इसलिए टेंस के अनुसार इसका भूतकाल रूप 'dared' बनाया गया है।\n\n**Example:** I dared to call him a fool. (मैंने उसे बेवकूफ़ कहने की हिम्मत की।)\nChintu dared to enter the haunted house. (चिंटू ने भूतिया घर में घुसने की हिम्मत की।)\n\n**Identification Trick:** वाक्य में 'dare' या 'dared' के ठीक बाद **'to'** लिखा हुआ दिखे, तो आँख बंद करके उसे **Main Verb** पहचान लें."
+      },
+      {
+        "q": "He _______ go to temple daily in his childhood.",
+        "options": [
+          "should (चाहिए)",
+          "used to (जाया करता था)",
+          "ought (चाहिए — नैतिक)",
+          "would to (गे)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** used to (जाया करता था)\n\n**Hint:** वाक्य में बचपन की किसी पुरानी आदत या दिनचर्या (Past habit) को व्यक्त करने का संकेत है।\n\n**Grammar Rule:** भूतकाल (Past) की किसी नियमित आदत, बीते समय की दिनचर्या या अवस्था को बताने के लिए हम **used to** का प्रयोग करते हैं। इसका ढाँचा **'used to + V1'** होता है।\n\n**Example:** He used to go to temple daily in his childhood. (वह अपने बचपन में रोज़ मंदिर जाया करता था।)\nI used to swim in the river when I was young. (जब मैं जवान था, तो नदी में तैरा करता था।)\n\n**Identification Trick:** वाक्य में **'in his childhood'** (बचपन में) या 'when I was young' जैसे बीते समय के शब्द हों और आदत की बात हो, तो वहाँ **used to** लगाएँ."
+      },
+      {
+        "q": "He is used to ______ in a noisy room.",
+        "options": [
+          "work (काम करना)",
+          "working (काम करने का आदी)",
+          "worked (काम किया)",
+          "works (काम करता है)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** working (काम करने का आदी)\n\n**Grammar Rule:** जब 'used to' के ठीक पहले कोई **Be Verb** (जैसे: is, am, are, was, were) लगा हो, तो इसका अर्थ \"किसी काम का आदी होना\" होता है। इस स्थिति में 'used to' के बाद हमेशा **Gerund (V-ing, जैसे working, living)** का उपयोग किया जाता है, न कि V1 का।\nढाँचा: **Subject + is/am/are/was/were + used to + V-ing**\n\n**Example:** He is used to working in a noisy room. (वह शोर-शराबे वाले कमरे में काम करने का आदी है।)\nThey are used to living in heavy traffic. (वे भारी ट्रैफिक में रहने के आदी हैं।)\n\n**Identification Trick:** वाक्य में 'used to' के तुरंत पहले **is, am, are, was** या **were** लिखा हो, तो आगे आँख बंद करके **V-ing** (-ing वाला क्रिया का रूप) लगाएँ।\n\n**Caution:** इनमें अंतर याद रखें:\n**used to + V1:** भूतकाल की आदत दिखाता है (जैसे: I used to wake up early - मैं पहले जल्दी उठता था)।\n**is/am/are + used to + V-ing:** वर्तमान में किसी काम की आदत या आदी होना दिखाता है (जैसे: I am used to waking up early - मुझे सुबह जल्दी उठने की आदत है)।"
+      },
+      {
+        "q": "_______ she to love you?",
+        "options": [
+          "Did (क्या)",
+          "Used (क्या करती थी)",
+          "Do (क्या)",
+          "Would (क्या)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Used (क्या करती थी)\n\n**Hint:** वाक्य में भूतकाल की आदत (Past habit) के बारे में प्रश्न पूछने का संकेत है।\n\n**Grammar Rule:** पुरानी या साहित्यिक अंग्रेज़ी शैली में, 'used to' वाले वाक्यों का प्रश्नवाचक (Interrogative) बनाने के लिए **Used** को सीधे वाक्य के शुरू में रखा जाता था। इसका ढाँचा होता है: **Used + Subject + to + V1?**\n\n**Example:** Used she to love you? (क्या वह तुमसे प्यार किया करती थी?)\nUsed they to visit the royal garden? (क्या वे शाही बगीचे में जाया करते थे?)\n\n**Identification Trick:** वाक्य में सब्जेक्ट (जैसे she, they) के ठीक बाद **'to + V1'** (जैसे to love, to visit) लिखा हो और अंत में प्रश्नवाचक चिह्न (?) हो, तो शुरू में **Used** लगाएँ."
+      },
+      {
+        "q": "Identify the function of 'used' in the sentence: 'He used so many things.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Adjective (विशेषण)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** जब 'used' का अर्थ \"इस्तेमाल किया\" (use का past tense) होता है और इसके साथ **'to' नहीं लगा होता**, तब यह कोई मॉडल वर्ब नहीं होता। यह साधारण Past Tense का **Main Verb (मुख्य क्रिया)** होता है।\n\n**Example:** He used so many things. (उसने बहुत सारी चीज़ों का इस्तेमाल किया।)\nI used a blue pen in my exam. (मैंने अपनी परीक्षा में नीले पेन का इस्तेमाल किया।)\n\n**Identification Trick:** वाक्य में 'used' के बाद कोई **'to'** न हो और सीधे कोई वस्तु (Object, जैसे so many things, a pen) लिखी हो, तो वह **Main Verb** होता है."
+      },
+      {
+        "q": "Identify the function of 'need' in the sentence: 'You need to talk to him.'",
+        "options": [
+          "Helping Verb (सहायक क्रिया)",
+          "Main Verb (मुख्य क्रिया)",
+          "Modal Auxiliary (मॉडल सहायक)",
+          "Adjective (विशेषण)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Main Verb (मुख्य क्रिया)\n\n**Grammar Rule:** जब 'need' का प्रयोग सकारात्मक (affirmative) वाक्यों में होता है और इसके ठीक बाद **'to + V1'** (जैसे: to talk, to study) लगा होता है, तो 'need' हमेशा **Main Verb (मुख्य क्रिया)** का कार्य करता है।\n\n**Example:** You need to talk to him. (तुम्हें उससे बात करने की ज़रूरत है।)\nYou need to submit your homework today. (तुम्हें आज अपना होमवर्क जमा करने की ज़रूरत है।)\n\n**Identification Trick:** वाक्य में 'need' के तुरंत बाद **'to'** लिखा हुआ दिखाई दे, तो समझ जाएँ कि 'need' यहाँ **Main Verb** के रूप में आया है."
+      },
+      {
+        "q": "He ______ not cry.",
+        "options": [
+          "dares",
+          "dare",
+          "do",
+          "did"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** dare\n\n**Hint:** वाक्य में हिम्मत या साहस (Courage/Boldness) को व्यक्त करने का संकेत है।\n\n**Grammar Rule:** जब 'dare' का प्रयोग नकारात्मक वाक्य में 'not' के साथ **Helping Verb** के रूप में होता है, तो कर्ता (Subject) Singular (जैसे He, She, It) होने पर भी इसमें **'-s' नहीं लगाया जाता**। यह हमेशा **dare not** रहता है (dares not नहीं होता)।\n\n**Example:** He dare not cry. (उसकी रोने की हिम्मत नहीं है।)\nHe dare not step back from the border. (उसकी सीमा से पीछे हटने की हिम्मत नहीं है।)\n\n**Identification Trick:** वाक्य में blank के ठीक बाद **'not + V1'** (जैसे not cry) लिखा हो, तो बिना 's' वाला **dare** चुनें."
+      },
+      {
+        "q": "We ______ to drink.",
+        "options": [
+          "ought (चाहिए — नैतिक)",
+          "should (चाहिए)",
+          "used (आदत थी)",
+          "Both A and C are grammatically correct"
+        ],
+        "ans": 3,
+        "explanation": "**Answer:** Both A and C are grammatically correct\n\n**Grammar Rule:** अंग्रेज़ी व्याकरण में दो मॉडल क्रियाएँ अपने साथ हमेशा **'to'** लेती हैं:\n1. **Ought to + V1:** यह नैतिक सलाह या कर्तव्य दर्शाती है (जैसे: We ought to drink water - हमें पानी पीना चाहिए)।\n2. **Used to + V1:** यह भूतकाल की आदत दर्शाती है (जैसे: We used to drink milk - हम दूध पिया करते थे)।\nचूँकि वाक्य में blank के ठीक बाद **'to drink'** (to + V1) लगा है, इसलिए **ought** और **used** दोनों ही ग्रामर के अनुसार बिल्कुल सही हैं।\n\n**Example:** We ought to drink 8 glasses of water daily. (हमें रोज़ 8 गिलास पानी पीना चाहिए।)\nWe used to drink milk every night. (हम पहले रोज़ रात को दूध पिया करते थे।)\n\n**Identification Trick:** वाक्य में blank के ठीक बाद **'to + V1'** (जैसे to drink) लिखा हो, तो याद रखें कि **ought** और **used** दोनों के साथ ही 'to' का प्रयोग होता है, जबकि 'should' के साथ 'to' नहीं लगाया जा सकता।"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Round 7: BSEB Previous Year Questions (बोर्ड परीक्षा अभ्यास)",
+    "summary": "इस round में Bihar Board (BSEB) Class 12 के पिछले सालों के actual exam questions हैं — ये questions बार-बार repeat होते हैं।",
+    "mcqs": [
+      {
+        "q": "[BSEB 2019, 2021] It _______ rain today.",
+        "options": [
+          "may (शायद / हो सकता है)",
+          "must (जरूर)",
+          "can (सकती है)",
+          "ought to (चाहिए)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** may (शायद / हो सकता है)\n\n**Grammar Rule:** जब हमें किसी काम के होने की संभावना (possibility) यानी 'चांस' बताना हो कि कोई काम हो भी सकता है और नहीं भी, तो हम 'may' का प्रयोग करते हैं। यह पक्का नहीं होता, बस एक अंदाज़ा (guess) होता है।\n\n**Example:** It may rain today. (आज शायद बारिश हो सकती है।)\nShe may come tomorrow. (वह शायद कल आ सकती है।)\n\n**Identification Trick:** जब भी वाक्य में मौसम (weather/rain) की बात हो, तो वहाँ संभावना दिखाने के लिए 'may' का उपयोग किया जाता है।\n\n**Caution:** 'Can' और 'May' दोनों का हिंदी मतलब 'सकता है' होता है। लेकिन 'Can' क्षमता (ability) दिखाता है (जैसे: I can lift this bag) और 'May' संभावना (possibility) दिखाता है (जैसे: It may rain today)."
+      },
+      {
+        "q": "[BSEB 2021, 2023] _______ you mind opening the window?",
+        "options": [
+          "Could (कृपया)",
+          "Would (कृपया — विनम्र)",
+          "Should (चाहिए)",
+          "Must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** Would (कृपया — विनम्र)\n\n**Grammar Rule:** जब हमें किसी से बहुत आदर और विनम्रता (politeness) के साथ कोई काम करने के लिए कहना हो, तो हम 'Would' का प्रयोग करते हैं। 'Would you mind...?' का अर्थ होता है \"क्या आप कृपया यह काम कर देंगे?\"\n\n**Example:** Would you mind opening the window? (क्या आप कृपया खिड़की खोल देंगे?)\nWould you mind sitting here? (क्या आप कृपया यहाँ बैठेंगे?)\n\n**Identification Trick:** वाक्य में जब भी 'you mind' के साथ V-ing (जैसे: opening, moving) लगा हो, तो खाली स्थान में हमेशा 'Would' भरा जाता है।\n\n**Caution:** विनम्र निवेदन (request) के लिए 'Could' का भी प्रयोग होता है, लेकिन 'mind' शब्द के साथ हमेशा 'Would' का ही तालमेल बैठता है। 'Could you mind' व्याकरण के अनुसार अशुद्ध माना जाता है."
+      },
+      {
+        "q": "[BSEB 2018, 2022] We _______ keep our promise.",
+        "options": [
+          "can (सकते हैं)",
+          "may (शायद)",
+          "must (जरूर — अनिवार्य)",
+          "should not (नहीं चाहिए)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** must (जरूर — अनिवार्य)\n\n**Grammar Rule:** जब कोई काम करना बहुत ज़रूरी हो और वह हमारी पक्की ज़िम्मेदारी (obligation) हो जिसे हम टाल नहीं सकते, तो वहाँ 'must' का प्रयोग करते हैं। इसका अर्थ 'ज़रूर करना चाहिए' होता है।\n\n**Example:** We must keep our promise. (हमें अपना वादा ज़रूर निभाना चाहिए।)\nYou must study for the exam. (तुम्हें परीक्षा के लिए ज़रूर पढ़ना चाहिए।)\n\n**Identification Trick:** वाक्य में जब 'keep promise' (वादा निभाना) जैसी किसी बड़ी नैतिक ज़िम्मेदारी की बात हो, तो वहाँ 'must' का प्रयोग होता है।\n\n**Caution:** 'Should' और 'Must' दोनों का अर्थ 'चाहिए' होता, पर 'Should' साधारण सलाह के लिए है और 'Must' पक्के कर्तव्य या नियम के लिए है."
+      },
+      {
+        "q": "[BSEB 2023] He _______ speak English fluently.",
+        "options": [
+          "can (सकता है)",
+          "may (शायद)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** can (सकता है)\n\n**Grammar Rule:** जब हमें किसी व्यक्ति की क्षमता (ability), योग्यता या कोई हुनर (skill) दिखाना हो कि वह कोई काम कर सकता है, तो हम 'can' का प्रयोग करते हैं।\n\n**Example:** He can speak English fluently. (वह तेज़ी से अंग्रेज़ी बोल सकता है।)\nI can run fast. (मैं तेज़ दौड़ सकता हूँ।)\n\n**Identification Trick:** जब भी वाक्य में भाषा बोलने (speak English), तैरने (swim), या किसी हुनर की बात हो, तो वहाँ क्षमता दिखाने के लिए 'can' का प्रयोग होता है."
+      },
+      {
+        "q": "[BSEB 2020, 2024] We _______ respect our national flag.",
+        "options": [
+          "should (चाहिए)",
+          "must (जरूर — अनिवार्य)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** must (जरूर — अनिवार्य)\n\n**Grammar Rule:** जब कोई काम करना हमारा राष्ट्रीय कर्तव्य (national duty) हो या कानूनी और नैतिक रूप से अत्यंत आवश्यक हो, तो हम 'must' का प्रयोग करते हैं।\n\n**Example:** We must respect our national flag. (हमें अपने राष्ट्रीय ध्वज का सम्मान ज़रूर करना चाहिए।)\nWe must love our country. (हमें अपने देश से ज़रूर प्यार करना चाहिए।)\n\n**Identification Trick:** वाक्य में जब भी राष्ट्रीय ध्वज (national flag) या देश के नियमों का सम्मान करने की बात हो, तो वहाँ 'must' का प्रयोग होता है।\n\n**Caution:** 'Should' का प्रयोग साधारण सलाह के लिए होता है, लेकिन राष्ट्रीय ध्वज का सम्मान करना एक अनिवार्य कर्तव्य है, इसलिए यहाँ 'should' की जगह 'must' सबसे सही विकल्प है."
+      },
+      {
+        "q": "[BSEB 2020, 2025] You _______ not spit on the floor.",
+        "options": [
+          "must (मनाही)",
+          "need (जरूरत)",
+          "should (चाहिए)",
+          "dare (हिम्मत)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** must (मनाही)\n\n**Grammar Rule:** जब किसी काम को करने की सख्त मनाही (strict prohibition) हो, यानी वह काम हरगिज़ नहीं करना है, तो हम 'must not' का प्रयोग करते हैं।\n\n**Example:** You must not spit on the floor. (तुम्हें फर्श पर बिल्कुल नहीं थूकना चाहिए।)\nYou must not touch this wire. (तुम्हें इस तार को बिल्कुल नहीं छूना चाहिए।)\n\n**Identification Trick:** वाक्य में जब फर्श पर थूकने (spit on the floor) जैसी सख्त पाबंदी वाली बात हो, तो वहाँ 'must not' का प्रयोग होता है."
+      },
+      {
+        "q": "[BSEB 2017, 2021] _______ I come in, sir?",
+        "options": [
+          "Can (क्या मैं)",
+          "May (अनुमति)",
+          "Could (कृपया)",
+          "Might (शायद)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** May (अनुमति)\n\n**Grammar Rule:** जब हम अपने से बड़े, शिक्षक (teacher), या किसी आदरणीय व्यक्ति से आदरपूर्वक औपचारिक अनुमति (formal permission) माँगते हैं, तो वाक्य की शुरुआत 'May' से करते हैं।\n\n**Example:** May I come in, sir? (सर, क्या मैं अंदर आ सकता हूँ?)\nMay I ask a question, madam? (मैडम, क्या मैं एक सवाल पूछ सकता हूँ?)\n\n**Identification Trick:** वाक्य के अंत में यदि 'sir', 'madam' या 'teacher' जैसे आदरसूचक शब्द हों और अनुमति माँगी जा रही हो, तो हमेशा 'May' का प्रयोग करें।\n\n**Caution:** दोस्तों से बातचीत में अनुमति के लिए 'Can' का प्रयोग होता है, लेकिन बड़ों या शिक्षकों के साथ 'Can' का प्रयोग करना असभ्य माना जाता है। वहाँ हमेशा 'May' का ही प्रयोग करें."
+      },
+      {
+        "q": "[BSEB 2018, 2023] We eat that we _______ live.",
+        "options": [
+          "can (सकें)",
+          "may (सकें — उद्देश्य)",
+          "should (चाहिए)",
+          "must (जरूर)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** may (सकें — उद्देश्य)\n\n**Grammar Rule:** जब वाक्य में कोई काम करने का उद्देश्य (purpose) बताया गया हो, और वहाँ 'that' या 'so that' (ताकि) का प्रयोग हुआ हो, तो उस उद्देश्य को दर्शाने के लिए हम 'may' का प्रयोग करते हैं।\n\n**Example:** We eat that we may live. (हम खाते हैं ताकि हम जीवित रह सकें।)\nWe work hard so that we may earn money. (हम कठिन परिश्रम करते हैं ताकि हम पैसे कमा सकें।)\n\n**Identification Trick:** वाक्य में जब 'that' या 'so that' (ताकि) लगा हो और उससे पहले कोई काम हो रहा हो, तो उसके बाद वाले खाली स्थान में हमेशा 'may' आता है."
+      },
+      {
+        "q": "[BSEB 2019, 2022] _______ you like to have another cup of tea?",
+        "options": [
+          "Will (क्या आप)",
+          "Should (चाहिए)",
+          "Would (क्या आप पसंद करेंगे)",
+          "Must (जरूर)"
+        ],
+        "ans": 2,
+        "explanation": "**Answer:** Would (क्या आप पसंद करेंगे)\n\n**Grammar Rule:** जब हम किसी को बहुत आदर और विनम्रता के साथ कोई चीज़ ऑफर (offer) करते हैं या उनकी पसंद पूछते हैं, तो हम 'Would' का प्रयोग करते हैं। 'Would you like...?' का अर्थ होता है \"क्या आप पसंद करेंगे?\"\n\n**Example:** Would you like to have another cup of tea? (क्या आप एक और कप चाय लेना पसंद करेंगे?)\nWould you like to play with us? (क्या आप हमारे साथ खेलना पसंद करेंगे?)\n\n**Identification Trick:** वाक्य में यदि 'like to' शब्द हो और शुरुआत में खाली स्थान हो, तो वहाँ हमेशा 'Would' भरा जाता है।\n\n**Caution:** विनम्रता से पूछने के लिए 'Will' की जगह 'Would' को सबसे उत्तम माना जाता है, क्योंकि 'Would' बहुत अधिक शिष्टाचार दर्शाता है."
+      },
+      {
+        "q": "[BSEB 2020, 2026] I _______ swim across the river when I was young.",
+        "options": [
+          "can (सकता हूँ)",
+          "could (सकता था)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकता था)\n\n**Grammar Rule:** जब हम बीते हुए समय (past tense) की किसी क्षमता (ability), ताकत या हुनर की बात करते हैं, तो हम 'could' का प्रयोग करते हैं। 'Could' क्रिया 'can' का ही भूतकाल रूप है।\n\n**Example:** I could swim across the river when I was young. (जब मैं जवान था, तब मैं नदी तैरकर पार कर सकता था।)\nHe could play the guitar when he was seven. (जब वह सात साल का था, तब वह गिटार बजा सकता था।)\n\n**Identification Trick:** वाक्य में यदि 'when I was young' या 'when I was a child' लिखा हो (यानी 'was' लगा हो), तो बीते समय की क्षमता दिखाने के लिए हमेशा 'could' का प्रयोग करें।\n\n**Caution:** वर्तमान समय की क्षमता के लिए 'can' का प्रयोग होता है और भूतकाल (बीते समय) की क्षमता के लिए हमेशा 'could' का प्रयोग होता है."
+      },
+      {
+        "q": "[BSEB 2021, 2024] Candidates _______ write their names on the booklet.",
+        "options": [
+          "should (चाहिए)",
+          "must (अनिवार्य)",
+          "can (सकते)",
+          "may (शायद)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** must (अनिवार्य)\n\n**Grammar Rule:** जब भी कोई परीक्षा के निर्देश (instructions), नियम या कोई अत्यंत आवश्यक आदेश हो जिसे मानना सबके लिए बिल्कुल अनिवार्य (compulsory) हो, तो वहाँ 'must' का प्रयोग करते हैं।\n\n**Example:** Candidates must write their names on the booklet. (परीक्षार्थियों को उत्तर पुस्तिका पर अपना नाम लिखना अनिवार्य है।)\nStudents must wear uniforms in school. (छात्रों के लिए स्कूल में यूनिफॉर्म पहनना अनिवार्य है।)\n\n**Identification Trick:** वाक्य में जब भी परीक्षार्थियों (Candidates), उत्तर पुस्तिका (booklet) या परीक्षा के सख्त नियमों की बात हो, तो वहाँ 'must' का प्रयोग होता है।\n\n**Caution:** 'Should' सामान्य सलाह के लिए होता है जहाँ नियम न मानने पर कोई दंड नहीं मिलता, लेकिन परीक्षा नियमों में दंड या नुकसान हो सकता है, इसलिए यहाँ 'must' का प्रयोग उचित है."
+      },
+      {
+        "q": "[BSEB 2023, 2026] You _______ consult a specialist immediately.",
+        "options": [
+          "should (चाहिए)",
+          "may (शायद)",
+          "might (शायद ही)",
+          "ought (चाहिए — नैतिक)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** should (चाहिए)\n\n**Grammar Rule:** जब हम किसी को कोई सामान्य सलाह (advice), सुझाव (suggestion), या सेहत से जुड़ी कोई राय देते हैं कि उसे यह काम करना चाहिए, तो हम 'should' का प्रयोग करते हैं।\n\n**Example:** You should consult a specialist immediately. (तुम्हें तुरंत किसी विशेषज्ञ डॉक्टर से सलाह लेनी चाहिए।)\nYou should sleep early. (तुम्हें जल्दी सोना चाहिए।)\n\n**Identification Trick:** वाक्य में जब भी डॉक्टर से सलाह लेने (consult a doctor) या दवाई लेने जैसी कोई सामान्य सेहत संबंधी सलाह दी जा रही हो, तो वहाँ 'should' का प्रयोग करें।\n\n**Caution:** यद्यपि 'ought to' का अर्थ भी \"चाहिए\" होता है, लेकिन 'ought' के साथ हमेशा 'to' आना आवश्यक है। चूँकि यहाँ वाक्य में 'to' नहीं है, इसलिए अकेला 'ought' अशुद्ध है और 'should' ही सही जवाब है."
+      },
+      {
+        "q": "[BSEB 2022] She _______ drive a car when she was only twelve.",
+        "options": [
+          "can (सकती है)",
+          "could (सकती थी)",
+          "may (शायद)",
+          "might (शायद ही)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** could (सकती थी)\n\n**Grammar Rule:** बीते हुए समय (past tense) की किसी भी क्षमता (ability), योग्यता या हुनर को दिखाने के लिए हम 'could' का प्रयोग करते हैं। यह 'can' का ही भूतकाल रूप है।\n\n**Example:** She could drive a car when she was only twelve. (जब वह केवल बारह वर्ष की थी, तब वह कार चला सकती थी।)\nHe could swim when he was five years old. (जब वह पाँच साल का था, तब वह तैर सकता था।)\n\n**Identification Trick:** वाक्य में यदि 'when she was...' या 'was' लिखा हो, तो यह बीते समय का संकेत है। बीते समय की क्षमता के लिए 'could' का प्रयोग किया जाता है।\n\n**Caution:** आज की क्षमता दिखाने के लिए 'can' का प्रयोग होता है और पुराने समय की क्षमता दिखाने के लिए 'could' का प्रयोग किया जाता है."
+      },
+      {
+        "q": "[BSEB 2019, 2025] We ______ to help the poor.",
+        "options": [
+          "should (चाहिए)",
+          "ought (चाहिए — नैतिक)",
+          "must (जरूर)",
+          "could (सकते)"
+        ],
+        "ans": 1,
+        "explanation": "**Answer:** ought (चाहिए — नैतिक)\n\n**Grammar Rule:** जब हमें कोई नैतिक कर्तव्य (moral duty) या सामाजिक ज़िम्मेदारी दर्शानी हो (जैसे गरीबों की मदद करना या बड़ों की इज़्ज़त करना), तो हम 'ought to' का प्रयोग करते हैं। 'Ought' के तुरंत बाद हमेशा 'to' आता है।\n\n**Example:** We ought to help the poor. (हमें गरीबों की मदद करनी चाहिए।)\nWe ought to speak the truth. (हमें सच बोलना चाहिए।)\n\n**Identification Trick:** वाक्य में खाली स्थान (blank) के तुरंत बाद यदि 'to' लगा हो, तो केवल 'ought' ही सही जवाब हो सकता है क्योंकि 'should' या 'must' के बाद 'to' नहीं लगाया जाता।\n\n**Caution:** याद रखने का सबसे आसान तरीका यह है कि 'ought' हमेशा 'to' के साथ जोड़ी बनाकर आता है (ought to), जबकि 'should' और 'must' के साथ 'to' का प्रयोग नहीं होता."
+      },
+      {
+        "q": "[BSEB 2018, 2022] _______ God give you peace!",
+        "options": [
+          "May (शुभकामना / प्रार्थना)",
+          "Might (शायद)",
+          "Does (क्या)",
+          "Can (सकना)"
+        ],
+        "ans": 0,
+        "explanation": "**Answer:** May (शुभकामना / प्रार्थना)\n\n**Grammar Rule:** जब हम किसी के लिए कोई प्रार्थना (prayer), शुभकामना (wish), या आशीर्वाद (blessing) प्रकट करते हैं, तो वाक्य की शुरुआत हमेशा 'May' से की जाती है।\n\n**Example:** May God give you peace! (भगवान आपको शांति प्रदान करें!)\nMay you succeed in life! (आप जीवन में सफल हों!)\n\n**Identification Trick:** वाक्य के अंत में विस्मयादिबोधक चिह्न (!) लगा हो और भगवान (God) या आशीर्वाद से जुड़ी बात हो, तो हमेशा वाक्य की शुरुआत 'May' से की जाती है."
+      }
+    ]
+  }
+]
